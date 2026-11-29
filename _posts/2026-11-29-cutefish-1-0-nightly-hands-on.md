@@ -5,6 +5,8 @@ categories: [cutefishos, cutefish, linux, screenshots]
 tags: [cutefish, cutefishos, cutefish-1-0, nightly, debian-13, trixie, hands-on, screenshots]
 description: "We tried the Cutefish 1.0 nightly live ISO on a laptop: a Mac-style desktop written in C++ and Skia on Debian 13, with a new dock, Control Center and Settings."
 image: /assets/images/post-images/cutefishos/cutefish-1-0-nightly-hands-on.webp
+video: "https://www.youtube.com/embed/iuS0ot2ASpY"
+videoTitle: "Cutefish 1.0 Nightly video tour"
 ---
 
 **Cutefish** 1.0 is back as nightly ISO builds, and we booted the late-November Cutefish 1.0 nightly on a real laptop to see how far the relaunched project has come. The short answer: the desktop already looks finished. It runs on Debian 13 "trixie", it boots into a polished Mac-style session with a floating dock and a global menu bar, and most of the system settings you would reach for on day one are already there.
@@ -116,3 +118,4 @@ Write the ISO to a USB stick with a tool such as Ventoy, Fedora Media Writer or 
 - [Cutefish downloads and nightly ISOs](https://download.cutefish.org/)
 - [Cutefish news](https://cutefish.org/news)
 - [Cutefish on GitHub](https://github.com/cutefishos)
+- [Cutefish 1.0 Nightly in 37 seconds (YouTube Short)](https://youtube.com/shorts/urYr_XzNQGc)
