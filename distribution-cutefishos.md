@@ -19,13 +19,14 @@ seo:
   type: OperatingSystem
 
 releases:
-  Cutefish 1.0 Nightly: https://cutefish.org/
+  Cutefish 1.0 Nightly: /cutefish-1-0-nightly-hands-on/
   CutefishOS 0.8 Beta: /cutefishos-08-beta/
   CutefishOS 0.7 Beta: /cutefishos-07-beta-introduces-more-features-improvements/
   CutefishOS 0.6 Beta: /cutefish-os-0.6-release/
   CutefishOS 0.5 Beta: /cutefishos-0.5-release/
 
 screenshots:
+  Cutefish 1.0 Nightly: /cutefish-1-0-nightly-hands-on/
   CutefishOS 0.7: /cutefishos-07-beta-introduces-more-features-improvements/
   CutefishOS 0.6: /cutefish-os-0.6-release/
 

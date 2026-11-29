@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-17T13:58:03Z",
+    "generated_at": "2026-11-29T09:00:40Z",
     "source_dir": "screenshots",
     "image_exts": [
       ".jpg",
@@ -481,6 +481,80 @@
       {
         "path": "/screenshots/BackBox 7/19 Shutdown confirmation.jpg",
         "filename": "19 Shutdown confirmation"
+      }
+    ],
+    "/screenshots/Cutefish 1.0 Nightly": [
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/01 installer language selection.webp",
+        "filename": "01 installer language selection"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/02 desktop with floating dock.webp",
+        "filename": "02 desktop with floating dock"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/03 app launcher.webp",
+        "filename": "03 app launcher"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/04 files app.webp",
+        "filename": "04 files app"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/05 settings about debian 13.webp",
+        "filename": "05 settings about debian 13"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/06 control center.webp",
+        "filename": "06 control center"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/07 notification center.webp",
+        "filename": "07 notification center"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/08 battery power modes.webp",
+        "filename": "08 battery power modes"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/09 sound menu.webp",
+        "filename": "09 sound menu"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/10 system menu.webp",
+        "filename": "10 system menu"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/11 shut down dialog.webp",
+        "filename": "11 shut down dialog"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/12 appearance dark mode.webp",
+        "filename": "12 appearance dark mode"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/13 dock and desktop settings.webp",
+        "filename": "13 dock and desktop settings"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/14 wallpaper settings.webp",
+        "filename": "14 wallpaper settings"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/15 system monitor.webp",
+        "filename": "15 system monitor"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/16 terminal live session.webp",
+        "filename": "16 terminal live session"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/17 htop in terminal.webp",
+        "filename": "17 htop in terminal"
+      },
+      {
+        "path": "/screenshots/Cutefish 1.0 Nightly/18 multitasking.webp",
+        "filename": "18 multitasking"
       }
     ],
     "/screenshots/Cutefish 2026": [
@@ -14843,6 +14917,100 @@
       {
         "path": "/screenshots/helloSystem 0.8/13 Shutdown.jpg",
         "filename": "13 Shutdown"
+      }
+    ],
+    "/screenshots/mylinuxbsdos1.4": [
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/01-boot-menu.webp",
+        "filename": "01-boot-menu"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/02-boot-splash.webp",
+        "filename": "02-boot-splash"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/04-desktop-wallpaper.webp",
+        "filename": "04-desktop-wallpaper"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/05-start-menu.webp",
+        "filename": "05-start-menu"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/06-terminal.webp",
+        "filename": "06-terminal"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/07-security-check.webp",
+        "filename": "07-security-check"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/08-file-manager.webp",
+        "filename": "08-file-manager"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/09-firefox-website.webp",
+        "filename": "09-firefox-website"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/10-firefox-docs.webp",
+        "filename": "10-firefox-docs"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/11-backgrounds-chooser.webp",
+        "filename": "11-backgrounds-chooser"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/12-wallpaper-shield.webp",
+        "filename": "12-wallpaper-shield"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/13-wallpaper-grid.webp",
+        "filename": "13-wallpaper-grid"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/14-wallpaper-circuit.webp",
+        "filename": "14-wallpaper-circuit"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/16-wallpaper-daylight.webp",
+        "filename": "16-wallpaper-daylight"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/17-installer-welcome.webp",
+        "filename": "17-installer-welcome"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/18-installer-edition.webp",
+        "filename": "18-installer-edition"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/19-installer-encryption.webp",
+        "filename": "19-installer-encryption"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/20-installer-summary.webp",
+        "filename": "20-installer-summary"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/vm-boot-menu.webp",
+        "filename": "vm-boot-menu"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/vm-desktop-welcome.webp",
+        "filename": "vm-desktop-welcome"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/vm-login-graphical.webp",
+        "filename": "vm-login-graphical"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/vm-splash.webp",
+        "filename": "vm-splash"
+      },
+      {
+        "path": "/screenshots/mylinuxbsdos1.4/vm-welcome.webp",
+        "filename": "vm-welcome"
       }
     ],
     "/screenshots/openSUSE Leap 15.1 Plasma": [
