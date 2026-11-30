@@ -7,14 +7,15 @@ type : Linux
 permalink: /distribution/4mlinux
 logo: 4mlinux.png
 preview: 4MLinux.jpg
-home_page: https://www.4mlinux.com/
+home_page: https://4mlinux.com/
 desktops: [JWM]
 base : Independent
 tagline: maintenance, multimedia, minserver & mystery
 image: /assets/images/preview/4MLinux.jpg
-description: "4MLinux is a lightweight, independent Linux distribution for rescue, multimedia, mini servers and retro gaming. See the latest 4MLinux 52.0 release, full version history, features and system requirements."
+description: "4MLinux is a small, independent 64-bit Linux distro for system rescue, multimedia, mini servers and games. Latest release 4MLinux 53.0, requirements and setup."
 
 releases:
+  4MLinux 53.0 STABLE: /4mlinux-53-0-stable-release/
   4MLinux 52.0 STABLE: /4mlinux-52-0-stable-release/
   4MLinux 51.0 STABLE: /4mlinux-51-0-release/
   4MLinux 49.0 STABLE: /4mlinux-49-0-stable-release/
@@ -43,78 +44,104 @@ releases:
 screenshots:
   4MLinux 29.0 : "/1-4mlinux-29.0-stable-screenshots/"
 
+faq:
+  "What does the 4M in 4MLinux stand for?": "Maintenance, Multimedia, Miniserver and Mystery. They are the four jobs the distribution is built around: system rescue, media playback, small servers and simple Linux games."
+  "Can 4MLinux run on a 32-bit computer?": "No. Current 4MLinux releases are built for x86_64 only and need a 64-bit processor. The 32-bit option the project mentions refers to 32-bit UEFI firmware, not 32-bit CPUs. For a 32-bit PC, look at antiX or Tiny Core Linux instead."
+  "How much RAM does 4MLinux need?": "The project lists 300 MB of RAM for a system installed to a hard drive and 2000 MB of RAM to run it as a live CD or USB."
+  "How do I install 4MLinux to a hard drive?": "Boot the live image and run the install2hd script. It formats the target partition as ext4 and makes it bootable, so pick the partition with care. Both BIOS and UEFI machines are supported."
+  "Does 4MLinux have a package manager?": "Not a full one. Software comes as addons (addon_*.tar.xz archives) that you install with the small zk tool. The same tool updates the system to the latest stable release with zk update."
+  "Is 4MLinux free and open source?": "Yes. 4MLinux is released under the GNU General Public License, version 3 or later, and is free to download from the official website. Individual addons keep their own licenses."
+  "What is the latest version of 4MLinux?": "4MLinux 53.0 STABLE, released on November 30, 2026. The 52 series is now OLD STABLE and reaches end of life in March 2027, and the 51 series is no longer supported."
+
 seo:
   type: SoftwareApplication
   name: 4MLinux
   operatingSystem: Linux
 ---
 
-4MLinux is a lightweight and independently developed GNU/Linux distribution designed for users who need a small, fast, and versatile operating system. Unlike many Linux distributions that focus on a single purpose, 4MLinux is built around four key areas: maintenance, multimedia, mini servers, and mystery, which refers to simple Linux games.
+4MLinux is a small, independent Linux distribution that packs a rescue toolkit, a media player setup, a set of network servers and a handful of games into one 64-bit system. Zbigniew Konojacki has developed it since 2010, and it is not based on any other distribution. The name comes from its four focus areas: maintenance, multimedia, miniserver and mystery (games).
 
-The distribution uses the lightweight [JWM](https://jwm-project.org/) desktop environment and is especially suitable for older computers, rescue tasks, and systems with limited hardware resources. The current stable release, [4MLinux 52.0](/4mlinux-52-0-stable-release/), ships with Linux kernel 6.18 LTS, [Firefox](/software/firefox) 153, and [LibreOffice](/software/libreoffice) 26.2.5.
+The current release is [4MLinux 53.0 STABLE](/4mlinux-53-0-stable-release/), released on November 30, 2026. It adds a stronger built-in firewall, better support for older Intel graphics, [LibreOffice](/software/libreoffice/) 26.8.3 and [Firefox](/software/firefox/) 160. The previous series, [4MLinux 52.0](/4mlinux-52-0-stable-release/), moved to the Linux 6.18 LTS kernel.
 
-## What is 4MLinux?
+## The four Ms: what 4MLinux is for
 
-4MLinux is an independently developed Linux distribution that focuses on simplicity and low system requirements. It can be used as:
+1. **Maintenance.** 4MLinux works as a system rescue live CD or USB. It ships with backup, partitioning and data recovery tools such as Midnight Commander, TestDisk, PhotoRec and nwipe.
+2. **Multimedia.** It plays a wide range of image, audio and video formats out of the box, with players such as [mpv](/software/mpv/), [VLC](/software/vlc/) and Audacious.
+3. **Miniserver.** The inetd super-server manages FTP, HTTP, SSH (with SFTP) and Telnet, and the project lists more services such as NFS, NTP and TFTP. This makes it easy to turn an old PC into a small file or web server on a home network.
+4. **Mystery.** A collection of classic Linux games, including some that run without a graphical session, such as 2048, Doom and Quake. Shareware game data downloads when you first need it.
 
-* A rescue live CD for recovering damaged systems
-* A lightweight desktop operating system
-* A multimedia workstation with support for popular audio and video formats
-* A small server platform using the built-in inetd service
-* A retro gaming environment with lightweight Linux games
+## Desktop and included software
 
-Because of its small size and minimal design, 4MLinux is often used on older laptops and desktop PCs that struggle with larger Linux distributions.
+4MLinux starts a graphical session with `startx`, which opens **JWM** (Joe's Window Manager). JWM is a window manager rather than a full desktop environment, so the interface is simple: a panel, menus and windows, with very little running in the background.
 
-## 4MLinux Features
+The default application set covers everyday desktop use:
 
-The name 4MLinux comes from its four main goals:
+* **Office:** [LibreOffice](/software/libreoffice/), plus AbiWord, [GIMP](/software/gimp/) and Gnumeric
+* **Web and email:** [Firefox](/software/firefox/) or Chrome, and [Thunderbird](/software/thunderbird/)
+* **Media:** Audacious, [mpv](/software/mpv/) and [VLC](/software/vlc/), with Mesa for 3D graphics and games
+* **Development:** PHP, Perl, Python and Ruby, plus MariaDB
 
-1. **Maintenance** – 4MLinux can be used as a rescue live CD to repair Linux and Windows systems, recover files, and manage partitions.
-2. **Multimedia** – The distribution includes support for playing video DVDs, music files, and other multimedia formats out of the box.
-3. **Mini Server** – 4MLinux includes inetd and can be configured as a lightweight web, FTP, or file server.
-4. **Mystery** – The project includes a collection of small Linux games for casual use.
+Exact versions change with every release. Check the latest [release post](/4mlinux-53-0-stable-release/) or the official addons list for the current numbers.
 
-Other important features include:
+## System requirements
 
-* Lightweight JWM desktop environment
-* Small ISO image suitable for older hardware
-* Fast boot time
-* Low RAM and storage usage
-* Includes common applications such as [Firefox](/software/firefox) and Chrome for browsing, [LibreOffice](/software/libreoffice) for office work, and [VLC](/software/vlc) and [mpv](/software/mpv) for media playback
-* Can run on both modern and legacy systems
+4MLinux runs on modest hardware, but it is **64-bit only**. The official requirements are:
 
-## Who Should Use 4MLinux?
+| Requirement | Minimum |
+|---|---|
+| Processor | 64-bit (x86_64) CPU |
+| RAM, installed to a hard drive | 300 MB |
+| RAM, running as live CD/USB | 2000 MB |
+| Firmware | BIOS or UEFI (32-bit and 64-bit UEFI) |
 
-4MLinux is a good choice for:
+The project does not publish a minimum disk size. The low RAM needs make 4MLinux a good fit for older 64-bit laptops and desktops. It will not boot on 32-bit-only processors. For those machines, [antiX](/distribution/antix), which still ships 32-bit images, or [Tiny Core Linux](/distribution/tinycore) are better options.
 
-* Users with old or low-end PCs
-* Anyone looking for a rescue or recovery Linux distribution
-* Users who want a small Linux distribution for basic desktop use
-* People who need a lightweight mini server
-* Linux enthusiasts who enjoy experimenting with niche and independent distributions
+## How to install 4MLinux
 
-If you want a modern Linux desktop with many preinstalled applications, other distributions may be more suitable. However, if your priority is speed and simplicity, 4MLinux is a popular choice among users looking for a lightweight Linux distribution.
+1. Download the ISO from the [official download page](https://4mlinux.com/index.php?page=download).
+2. Write it to a USB stick or CD and boot from it. You can use 4MLinux live without installing anything.
+3. To install, run the `install2hd` script. It formats the chosen partition as ext4 and makes it bootable, so check the target partition first, since its data will be erased.
 
-## 4MLinux System Requirements
+The install CD also includes a Legacy Installer for machines with as little as 128 MB of RAM.
 
-4MLinux is designed to run on systems with limited hardware resources. In most cases, it works well on:
+## Software management with addons and zk
 
-* 1 GB of RAM or more
-* Around 2–4 GB of free disk space
-* Basic graphics hardware
+4MLinux does not use a package manager like APT or DNF. Extra software comes as **addons**, compressed archives named `addon_*.tar.xz`, which live in `/var/4MLinux`. The small `zk` tool handles them:
 
-These low requirements make it useful for reviving old computers.
+* `zk addon.tar.xz` installs an addon
+* `zk update` updates the system to the latest stable release
 
-## Frequently Asked Questions
+Some programs and games are offered as downloadable extensions rather than shipped on the ISO. This keeps the ISO small, but the software library is much smaller than on Debian- or Arch-based distributions. If you need a large repository, a lightweight distro such as [antiX](/distribution/antix) gives you access to Debian's full package archive.
 
-**Is 4MLinux free to use?**
-Yes. 4MLinux is free and open source, and can be downloaded and used without cost from the [official 4MLinux website](https://www.4mlinux.com/).
+## Release cycle and support
 
-**What does the "4M" in 4MLinux stand for?**
-The four Ms are Maintenance, Multimedia, Mini server, and Mystery (games) — the four core use cases the distribution is designed around.
+4MLinux follows a fixed cycle, with a new major series every few months. Each series moves through these stages:
 
-**Can 4MLinux be used as a rescue disk?**
-Yes. 4MLinux can boot as a live CD/USB to repair Linux and Windows installations, recover files, and manage disk partitions, making it a popular choice for system recovery.
+* **Core BETA:** a minimal boot system with the new kernel and core libraries
+* **BETA:** the full system for testing
+* **STABLE:** the recommended release
+* **OLD STABLE:** still supported for a few months while users move to the new series
+* **End of life:** no more updates
 
-**What is the latest version of 4MLinux?**
-The latest stable release is [4MLinux 52.0](/4mlinux-52-0-stable-release/), built on Linux kernel 6.18 LTS. See the release list below for the full version history.
+For the 53 series, the Core BETA arrived in August 2026, the BETA in September 2026 and the STABLE release in November 2026. The project lists end of life for July 2027. When a new series becomes stable, plan to upgrade before the previous one reaches end of life.
+
+## Who should use 4MLinux?
+
+4MLinux is a good choice if you:
+
+* Want a rescue USB with recovery and partitioning tools that also works as a usable desktop
+* Have an older 64-bit PC with little RAM
+* Want to set up a small FTP, web or SSH server without a complex setup
+* Enjoy small, independent distributions built by one developer
+
+It is a poor fit if you need a large software repository, a full desktop environment such as [KDE Plasma](/desktop/plasma) or GNOME, or support for 32-bit processors.
+
+## Related tools from the 4MLinux project
+
+The developer also maintains several special-purpose systems built on 4MLinux:
+
+* **TheSSS** (The Smallest Server Suite), a server-focused edition <!-- VERIFY: expansion of TheSSS name on 4mlinux.com fork3 page -->
+* **Antivirus Live CD**, a rescue system with ClamAV for scanning infected computers
+* **BakAndImgCD**, a live system built on the 4MLinux backup scripts
+
+You can find all of them on the [official 4MLinux website](https://4mlinux.com/).
