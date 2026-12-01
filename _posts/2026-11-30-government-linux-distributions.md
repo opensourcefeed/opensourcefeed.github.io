@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "Government Linux Distributions: A Country-by-Country Guide"
-categories: [linux, kite, pardus, rosa, deepin]
-tags: [government-linux, digital-sovereignty, astra-linux, alt-linux, kylin, openkylin, uos, pardus, kite-linux, boss-linux, maya-os, red-star-os, gendbuntu, limux, nova, canaima, huayra, gooroom]
-description: "Which countries build their own Linux? A guide to government Linux distributions, from Astra Linux, Kylin and Pardus to KITE GNU/Linux, BOSS and Red Star OS."
+categories: [linux, kite, pardus, rosa, deepin, nixos]
+tags: [government-linux, digital-sovereignty, astra-linux, alt-linux, kylin, openkylin, uos, pardus, kite-linux, boss-linux, maya-os, red-star-os, gendbuntu, limux, nova, canaima, huayra, gooroom, nixos, securix, bureautix, dawo]
+description: "Which countries build their own Linux? From Astra Linux, Kylin and Pardus to KITE GNU/Linux and new NixOS desktops in France and the Netherlands."
 image: /assets/images/post-images/government-linux/government-linux-distributions.webp
 ---
 
-Governments have been building, funding or mandating their own Linux distributions for more than two decades. Some want to stop depending on foreign software vendors, some want to cut licence costs in schools, and some need an operating system they can certify for classified work. The results range from systems running on hundreds of thousands of desktops to projects that quietly disappeared after a change of government.
+Governments have been building, funding or mandating their own Linux distributions for more than two decades. Some want to stop depending on foreign software vendors, some want to cut licence costs in schools, and some need an operating system they can certify for classified work. The results range from systems running on hundreds of thousands of desktops to projects that quietly disappeared after a change of government. The newest wave comes from Europe, where France and the Netherlands are building government desktops on [NixOS](/distribution/nixos).
 
 This guide covers the best-known **government Linux distributions**: who builds each one, what it is based on, whether you can download it, and why some projects lasted while others were abandoned.
 
@@ -17,7 +17,7 @@ This guide covers the best-known **government Linux distributions**: who builds 
 
 "Government Linux" describes three quite different situations, and mixing them up leads to wrong conclusions:
 
-- **Government-built:** a state agency, state university or state-owned company develops the distribution itself. Examples: [Pardus](/distribution/pardus) (Turkey), [KITE GNU/Linux](/distribution/kite) (Kerala, India), BOSS Linux (India), Nova (Cuba) and Red Star OS (North Korea).
+- **Government-built:** a state agency, state university or state-owned company develops the distribution itself. Examples: [Pardus](/distribution/pardus) (Turkey), [KITE GNU/Linux](/distribution/kite) (Kerala, India), BOSS Linux (India), Nova (Cuba), Red Star OS (North Korea), and the NixOS-based Sécurix (France) and DAWO (Netherlands).
 - **Government-endorsed or certified:** a company builds the system, and the state certifies it, lists it on an approved-software register or requires agencies to buy domestic software. Examples: Astra Linux, ALT Linux and [ROSA Linux](/distribution/rosa) in Russia; Kylin and UOS in China.
 - **Government-used:** an agency adopts an existing distribution, usually [Ubuntu](/distribution/ubuntu), and customises it for internal use. Examples: GendBuntu at the French Gendarmerie and the former LiMux project in Munich.
 
@@ -41,6 +41,8 @@ This guide covers the best-known **government Linux distributions**: who builds 
 | Venezuela | Canaima | Debian | Government-built | Yes | Active |
 | Argentina | Huayra | Debian | Government-built (education) | Formerly | Appears inactive |
 | France | GendBuntu | Ubuntu | Government-used | No | Active, internal |
+| France | Sécurix / Bureautix | [NixOS](/distribution/nixos) | Government-built | Public code (MIT) | Alpha |
+| Netherlands | DAWO | [NixOS](/distribution/nixos) | Government-built | Public code | Pilot |
 | Germany (Munich) | LiMux | Ubuntu | Government-used | No | Ended 2017–2020 |
 | Spain (Extremadura) | gnuLinEx | Debian | Regional government | Formerly | Ended |
 | Spain (Andalusia) | Guadalinex | Ubuntu | Regional government | Formerly | Ended 2018 |
@@ -142,6 +144,29 @@ The French **Gendarmerie Nationale** took a different route. Instead of building
 
 In Germany, the state of **Schleswig-Holstein** is following a similar path. It is moving around 30,000 public-sector PCs from Windows to Linux and from Microsoft Office to LibreOffice and Nextcloud, with most of the work due by 2029. The state presents the move as a question of digital sovereignty rather than only cost.
 
+## Europe's new wave: NixOS-based government desktops
+
+The most recent government Linux projects in Europe share an unexpected base: [NixOS](/distribution/nixos). NixOS describes the entire system in declarative configuration files, so the same configuration produces the same machine every time. For an administration that has to manage, audit and rebuild hundreds or thousands of identical workstations, that reproducibility is the main attraction. Both projects build on NixOS rather than forking it, and both publish their code.
+
+### Sécurix and Bureautix (France)
+
+In April 2026, France's interministerial digital directorate, **DINUM**, announced a plan to reduce the state's dependence on non-European software, starting with moving its own [roughly 250 workstations from Windows to Linux](https://www.numerique.gouv.fr/sinformer/espace-presse/souverainete-numerique-reduction-dependances-extra-europeennes/). Each ministry was also asked to draw up its own plan for reducing such dependencies.
+
+The technical work is published as two projects:
+
+- **[Sécurix](https://github.com/cloud-gouv/securix)** is a hardened NixOS configuration for system administrators. It applies the secure-administration guidelines of ANSSI, France's national cybersecurity agency, and replaces password logins with FIDO2 hardware security keys, with TPM2 support. It is MIT-licensed and, according to its [documentation](https://cloud-gouv.github.io/securix/en/), is meant as a base for centrally managed workstations rather than a standalone distribution.
+- **[Bureautix](https://github.com/cloud-gouv/bureautix-example)** is a reference template for ordinary office workstations, with KDE Plasma and a choice of office suites (LibreOffice, ONLYOFFICE and WPS Office). Organisations are expected to fork it and adapt it to their needs.
+
+Both are at an early stage: Sécurix is still labelled alpha, and DINUM has not published a full timetable or budget for the wider migration.
+
+### DAWO (Netherlands)
+
+The Dutch government's **DAWO** (Digitaal Autonome Werkomgeving Overheid, "Digital Autonomous Work Environment for Government") goes further. It aims to provide a complete government workplace: the operating system, an office suite, collaboration and cloud services, and IT management tools, all built around a NixOS client. The project is linked to the Ministry of the Interior and Kingdom Relations (BZK), and its code is public on the government's own [code.overheid.nl](https://code.overheid.nl/MinBZK) forge and on [Codeberg](https://codeberg.org/DAWO). The [official project site](https://dawo.overheid-a.nl/) is in Dutch.
+
+In July 2026, the interdepartmental commission that oversees central government business operations made a standardised, sovereign digital workplace an official requirement and tasked the government IT providers SSC-ICT, DICTU and DUO-ICT with building it. Eight municipalities are piloting DAWO through the Association of Netherlands Municipalities (VNG), and the team has said it hopes to release a first stable version in 2027.
+
+According to press coverage, the team also looked at openSUSE and Fedora but rejected them because of their links to SUSE and to Red Hat, which is owned by IBM. NixOS, which began as a research project at Utrecht University, has no single company controlling it. Reports have connected the project's urgency to the 2025 US sanctions on the International Criminal Court in The Hague, which cut the court's chief prosecutor off from Microsoft services, although that was the press's framing rather than an official statement.
+
 ## Latin America: Nova, Canaima and Huayra
 
 - **Nova (Cuba):** developed at the University of Information Sciences (UCI) in Havana. The first versions were based on Gentoo before the project moved to Ubuntu. The most recent version is Nova 9.0, released in October 2023, but the project website appears to have been unmaintained since 2024.
@@ -183,6 +208,7 @@ If you are curious, the easiest options are the ones published as free downloads
 - **[KITE GNU/Linux](/distribution/kite):** shows what a complete education-focused desktop looks like.
 - **[deepin](/distribution/deepin):** the community base of China's UOS, with its own DDE desktop.
 - **[ROSA Fresh](/distribution/rosa)** and **openKylin:** for a look at Russian and Chinese desktop design.
+- **Sécurix and Bureautix:** if you already run [NixOS](/distribution/nixos), you can read and reuse the French government's public configurations.
 
 Try them in a virtual machine or from a live USB stick first. Commercial editions such as Astra Linux Special Edition, Kylin OS and UOS are licensed products aimed at organisations in their home countries.
 
@@ -190,7 +216,11 @@ Try them in a virtual machine or from a live USB stick first. Commercial edition
 
 ### Which countries have their own Linux operating system?
 
-Many do. Turkey (Pardus), India (BOSS Linux and Maya OS), China (Kylin and UOS), Russia (Astra Linux, ALT Linux and ROSA), Cuba (Nova), Venezuela (Canaima) and North Korea (Red Star OS) all have government-built or government-backed distributions. Regional examples include KITE GNU/Linux in Kerala and the former gnuLinEx and Guadalinex in Spain.
+Many do. Turkey (Pardus), India (BOSS Linux and Maya OS), China (Kylin and UOS), Russia (Astra Linux, ALT Linux and ROSA), Cuba (Nova), Venezuela (Canaima) and North Korea (Red Star OS) all have government-built or government-backed distributions. Regional examples include KITE GNU/Linux in Kerala and the former gnuLinEx and Guadalinex in Spain. In Europe, France (Sécurix) and the Netherlands (DAWO) are building government desktops on NixOS.
+
+### Why are governments choosing NixOS?
+
+NixOS defines the whole system in declarative configuration files, so administrators can reproduce, review and roll back every workstation from the same code. That suits large, audited fleets. In the Dutch case, reports also say NixOS was chosen because no single company controls it, unlike openSUSE or Fedora.
 
 ### Can I download government Linux distributions?
 
