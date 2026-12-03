@@ -2,7 +2,7 @@
 layout: post
 title: "Government Linux Distributions: A Country-by-Country Guide"
 categories: [linux, kite, pardus, rosa, deepin, nixos]
-tags: [government-linux, digital-sovereignty, astra-linux, alt-linux, kylin, openkylin, uos, pardus, kite-linux, boss-linux, maya-os, red-star-os, gendbuntu, limux, nova, canaima, huayra, gooroom, nixos, securix, bureautix, dawo]
+tags: [government-linux, digital-sovereignty, astra-linux, alt-linux, kylin, openkylin, uos, pardus, kite-linux, boss-linux, maya-os, red-star-os, gendbuntu, limux, nova, canaima, huayra, gooroom, nixos, securix, bureautix, dawo, gobmis, goblin, devuan]
 description: "Which countries build their own Linux? From Astra Linux, Kylin and Pardus to KITE GNU/Linux and new NixOS desktops in France and the Netherlands."
 image: /assets/images/post-images/government-linux/government-linux-distributions.webp
 ---
@@ -17,7 +17,7 @@ This guide covers the best-known **government Linux distributions**: who builds 
 
 "Government Linux" describes three quite different situations, and mixing them up leads to wrong conclusions:
 
-- **Government-built:** a state agency, state university or state-owned company develops the distribution itself. Examples: [Pardus](/distribution/pardus) (Turkey), [KITE GNU/Linux](/distribution/kite) (Kerala, India), BOSS Linux (India), Nova (Cuba), Red Star OS (North Korea), and the NixOS-based Sécurix (France) and DAWO (Netherlands).
+- **Government-built:** a state agency, state university or state-owned company develops the distribution itself. Examples: [Pardus](/distribution/pardus) (Turkey), [KITE GNU/Linux](/distribution/kite) (Kerala, India), GobMis (Misiones, Argentina), BOSS Linux (India), Nova (Cuba), Red Star OS (North Korea), and the NixOS-based Sécurix (France) and DAWO (Netherlands).
 - **Government-endorsed or certified:** a company builds the system, and the state certifies it, lists it on an approved-software register or requires agencies to buy domestic software. Examples: Astra Linux, ALT Linux and [ROSA Linux](/distribution/rosa) in Russia; Kylin and UOS in China.
 - **Government-used:** an agency adopts an existing distribution, usually [Ubuntu](/distribution/ubuntu), and customises it for internal use. Examples: GendBuntu at the French Gendarmerie and the former LiMux project in Munich.
 
@@ -40,6 +40,7 @@ This guide covers the best-known **government Linux distributions**: who builds 
 | Cuba | Nova | Ubuntu | Government-built | Formerly | Unclear |
 | Venezuela | Canaima | Debian | Government-built | Yes | Active |
 | Argentina | Huayra | Debian | Government-built (education) | Formerly | Appears inactive |
+| Argentina (Misiones) | GobMis / GobLin | [Devuan](/distribution/devuan) | Provincial government | Yes | Active |
 | France | GendBuntu | Ubuntu | Government-used | No | Active, internal |
 | France | Sécurix / Bureautix | [NixOS](/distribution/nixos) | Government-built | Public code (MIT) | Alpha |
 | Netherlands | DAWO | [NixOS](/distribution/nixos) | Government-built | Public code | Pilot |
@@ -116,7 +117,7 @@ The current major release, [Pardus 25 "Bilge"](https://pardus.org.tr/en/pardus-2
 
 **Maya OS** was reported in August 2023 as the Indian Ministry of Defence's replacement for Windows on its internet-connected computers. According to press reports, it is based on Ubuntu and ships with an endpoint protection system called **Chakravyuh**. Maya OS is not publicly available, and nearly all public information about it comes from news reports quoting officials rather than from technical documentation.
 
-## Regional governments: KITE GNU/Linux, gnuLinEx, Guadalinex and LiMux
+## Regional governments: KITE GNU/Linux, GobMis, gnuLinEx, Guadalinex and LiMux
 
 National governments are not the only ones building distributions. Some of the most successful, and most instructive, projects come from states, regions and cities.
 
@@ -127,6 +128,14 @@ National governments are not the only ones building distributions. Some of the m
 KITE stands out among government distributions because its goal is education rather than security. It bundles educational software such as GeoGebra, GCompris and programming tools, includes full Malayalam support, and offers a lite edition for older hardware. Indian media have estimated that using free software instead of proprietary licences saves Kerala's public schools around ₹3,000 crore.
 
 ![GeoGebra running on KITE GNU/Linux, the Ubuntu-based OS for Kerala's public schools](/assets/images/post-images/government-linux/kite-gnu-linux-geogebra.webp)
+
+### GobMis and GobLin (Misiones, Argentina)
+
+[GobMis GNU/Linux](https://distro.misiones.gob.ar/) is developed by the government of Misiones, a province in north-eastern Argentina, through its directorate for management modernisation and e-government. It is built for the province's public offices and is based on [Devuan](/distribution/devuan), the Debian derivative without systemd. The current release, **GobMis 5.0 "Yetapá"**, is based on Devuan 6 (Debian 13) and was built in March 2026 with Linux kernel 6.18.
+
+GobMis is designed around office work. It ships LibreOffice as the standard office suite, in line with a provincial decree (1800/07) that requires the OpenDocument Format (ODF) in the provincial administration. It also includes the Nextcloud client, OpenVPN, the AutoFirma digital-signature tool, Thunderbird and Firefox ESR. The project states that the system contains no telemetry and that updates come from the province's own repository. It is free to download as a live ISO of about 3.8 GB.
+
+What makes the project unusual is its companion, [GobLin GNU/Linux](https://distro.misiones.gob.ar/goblin/en-index.html), short for "Linux for Governments". GobLin uses the same Devuan base and software selection, but it is offered to any public administration that wants to move to Linux, with its website in Spanish, English and Portuguese. GobLin is listed on the European Commission's Joinup platform for interoperable public-sector software, and according to the project it won the u-GOB 2022 award in the digital transformation and government innovation category. Few government distributions are designed from the start to be reused by other governments.
 
 ### gnuLinEx (Extremadura) and Guadalinex (Andalusia)
 
@@ -171,7 +180,7 @@ According to press coverage, the team also looked at openSUSE and Fedora but rej
 
 - **Nova (Cuba):** developed at the University of Information Sciences (UCI) in Havana. The first versions were based on Gentoo before the project moved to Ubuntu. The most recent version is Nova 9.0, released in October 2023, but the project website appears to have been unmaintained since 2024.
 - **[Canaima](https://canaima.softwarelibre.gob.ve/) (Venezuela):** a Debian-based distribution backed by the Venezuelan government and used on school laptops and in public administration. The 8.x "Kavanayén" series is based on Debian 13, and a 9.0 beta has been announced.
-- **Huayra (Argentina):** a Debian-based system built for the Conectar Igualdad programme, which gave netbooks to public secondary school students. Development passed to the state company Educ.ar. The last major release, Huayra 6.0 from 2023, is based on Debian 11, and the project appears to be inactive.
+- **Huayra (Argentina):** a Debian-based system built for the Conectar Igualdad programme, which gave netbooks to public secondary school students. Development passed to the state company Educ.ar. The last major release, Huayra 6.0 from 2023, is based on Debian 11, and the project appears to be inactive. At the provincial level, Argentina is still active: the province of Misiones develops [GobMis and GobLin](#gobmis-and-goblin-misiones-argentina) on a Devuan base.
 
 ## South Korea: Gooroom
 
@@ -207,6 +216,7 @@ If you are curious, the easiest options are the ones published as free downloads
 - **[Pardus](/distribution/pardus):** a polished Debian 13 desktop with Xfce or GNOME, and a good choice for a first look.
 - **[KITE GNU/Linux](/distribution/kite):** shows what a complete education-focused desktop looks like.
 - **[deepin](/distribution/deepin):** the community base of China's UOS, with its own DDE desktop.
+- **GobLin:** a Devuan-based office desktop that the province of Misiones offers to any government, and to anyone curious about a systemd-free government system.
 - **[ROSA Fresh](/distribution/rosa)** and **openKylin:** for a look at Russian and Chinese desktop design.
 - **Sécurix and Bureautix:** if you already run [NixOS](/distribution/nixos), you can read and reuse the French government's public configurations.
 
@@ -216,7 +226,7 @@ Try them in a virtual machine or from a live USB stick first. Commercial edition
 
 ### Which countries have their own Linux operating system?
 
-Many do. Turkey (Pardus), India (BOSS Linux and Maya OS), China (Kylin and UOS), Russia (Astra Linux, ALT Linux and ROSA), Cuba (Nova), Venezuela (Canaima) and North Korea (Red Star OS) all have government-built or government-backed distributions. Regional examples include KITE GNU/Linux in Kerala and the former gnuLinEx and Guadalinex in Spain. In Europe, France (Sécurix) and the Netherlands (DAWO) are building government desktops on NixOS.
+Many do. Turkey (Pardus), India (BOSS Linux and Maya OS), China (Kylin and UOS), Russia (Astra Linux, ALT Linux and ROSA), Cuba (Nova), Venezuela (Canaima) and North Korea (Red Star OS) all have government-built or government-backed distributions. Regional examples include KITE GNU/Linux in Kerala, GobMis in the Argentine province of Misiones, and the former gnuLinEx and Guadalinex in Spain. In Europe, France (Sécurix) and the Netherlands (DAWO) are building government desktops on NixOS.
 
 ### Why are governments choosing NixOS?
 
@@ -224,7 +234,7 @@ NixOS defines the whole system in declarative configuration files, so administra
 
 ### Can I download government Linux distributions?
 
-Some of them. Pardus, KITE GNU/Linux, BOSS Linux and Canaima are free to download, as are the community projects deepin, openKylin and ROSA Fresh. Astra Linux Special Edition, Kylin OS and UOS are commercial products. Maya OS and GendBuntu are internal systems, and Red Star OS has never been officially released outside North Korea.
+Some of them. Pardus, KITE GNU/Linux, BOSS Linux, Canaima, GobMis and GobLin are free to download, as are the community projects deepin, openKylin and ROSA Fresh. Astra Linux Special Edition, Kylin OS and UOS are commercial products. Maya OS and GendBuntu are internal systems, and Red Star OS has never been officially released outside North Korea.
 
 ### Is a government Linux distribution safe to use?
 
