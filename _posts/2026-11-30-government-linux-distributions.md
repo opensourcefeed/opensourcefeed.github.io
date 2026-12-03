@@ -4,14 +4,14 @@ title: "Government Linux Distributions: A Country-by-Country Guide"
 categories: [linux, kite, pardus, rosa, deepin, nixos]
 tags: [government-linux, digital-sovereignty, astra-linux, alt-linux, kylin, openkylin, uos, pardus, kite-linux, boss-linux, maya-os, red-star-os, gendbuntu, limux, nova, canaima, huayra, gooroom, nixos, securix, bureautix, dawo, gobmis, goblin, devuan]
 description: "Which countries build their own Linux? From Astra Linux, Kylin and Pardus to KITE GNU/Linux and new NixOS desktops in France and the Netherlands."
-image: /assets/images/post-images/government-linux/government-linux-distributions.webp
+image: /assets/images/post-images/government-linux/government-linux-distributions-map.webp
 ---
 
 Governments have been building, funding or mandating their own Linux distributions for more than two decades. Some want to stop depending on foreign software vendors, some want to cut licence costs in schools, and some need an operating system they can certify for classified work. The results range from systems running on hundreds of thousands of desktops to projects that quietly disappeared after a change of government. The newest wave comes from Europe, where France and the Netherlands are building government desktops on [NixOS](/distribution/nixos).
 
 This guide covers the best-known **government Linux distributions**: who builds each one, what it is based on, whether you can download it, and why some projects lasted while others were abandoned.
 
-![Desktops of KITE GNU/Linux, Pardus and ROSA Linux, alongside deepin, the community base of China's UOS](/assets/images/post-images/government-linux/government-linux-distributions.webp)
+![World map highlighting countries with government-built or government-backed Linux distributions, with logos of Pardus, KITE GNU/Linux, ROSA, Kylin Software, UOS, BOSS Linux, GobMis, Canaima and Nova](/assets/images/post-images/government-linux/government-linux-distributions-map.webp)
 
 ## Built, endorsed or just used? Three kinds of government Linux
 
@@ -32,7 +32,7 @@ This guide covers the best-known **government Linux distributions**: who builds 
 | China | openKylin | Independent | Community (industry-backed) | Yes | Active |
 | China | UOS | [deepin](/distribution/deepin) / Debian | Domestic vendor | No (deepin is free) | Active |
 | Turkey | [Pardus](/distribution/pardus) | Debian | Government-built | Yes | Active |
-| India | BOSS Linux | Debian | Government-built | Yes | Active |
+| India | [BOSS Linux](/distribution/boss) | Debian | Government-built | Yes | Active |
 | India | Maya OS | Ubuntu | Government-built (defence) | No | Internal only |
 | India (Kerala) | [KITE GNU/Linux](/distribution/kite) | Ubuntu | State government | Yes | Active |
 | South Korea | Gooroom | Debian | Government-funded platform | Yes | Unclear |
@@ -111,7 +111,7 @@ The current major release, [Pardus 25 "Bilge"](https://pardus.org.tr/en/pardus-2
 
 ### BOSS Linux
 
-**BOSS Linux** (Bharat Operating System Solutions) is developed by C-DAC, a research organisation under India's Ministry of Electronics and Information Technology. It is based on Debian and focuses on support for Indian languages. The latest version, **BOSS 10 "Pragya"**, was released in March 2024 with the Cinnamon desktop. BOSS has been promoted for government offices and schools, but it has not achieved wide adoption beyond them. Unlike most Debian derivatives, BOSS does not publish its full source code in a public repository.
+**[BOSS Linux](/distribution/boss)** (Bharat Operating System Solutions) is developed by C-DAC, a research organisation under India's Ministry of Electronics and Information Technology. It is based on Debian and focuses on support for Indian languages. The latest version, **BOSS 10 "Pragya"**, was released in March 2024 with the Cinnamon desktop. BOSS has been promoted for government offices and schools, but it has not achieved wide adoption beyond them. Unlike most Debian derivatives, BOSS does not publish its full source code in a public repository.
 
 ### Maya OS
 
