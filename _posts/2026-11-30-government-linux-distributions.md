@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Government Linux Distributions: A Country-by-Country Guide"
-categories: [linux, kite, pardus, rosa, deepin, nixos]
+categories: [linux, kite, pardus, rosa, deepin, nixos, boss]
 tags: [government-linux, digital-sovereignty, astra-linux, alt-linux, kylin, openkylin, uos, pardus, kite-linux, boss-linux, maya-os, red-star-os, gendbuntu, limux, nova, canaima, huayra, gooroom, nixos, securix, bureautix, dawo, gobmis, goblin, devuan]
 description: "Which countries build their own Linux? From Astra Linux, Kylin and Pardus to KITE GNU/Linux and new NixOS desktops in France and the Netherlands."
 image: /assets/images/post-images/government-linux/government-linux-distributions-map.webp
@@ -17,7 +17,7 @@ This guide covers the best-known **government Linux distributions**: who builds 
 
 "Government Linux" describes three quite different situations, and mixing them up leads to wrong conclusions:
 
-- **Government-built:** a state agency, state university or state-owned company develops the distribution itself. Examples: [Pardus](/distribution/pardus) (Turkey), [KITE GNU/Linux](/distribution/kite) (Kerala, India), GobMis (Misiones, Argentina), BOSS Linux (India), Nova (Cuba), Red Star OS (North Korea), and the NixOS-based Sécurix (France) and DAWO (Netherlands).
+- **Government-built:** a state agency, state university or state-owned company develops the distribution itself. Examples: [Pardus](/distribution/pardus) (Turkey), [KITE GNU/Linux](/distribution/kite) (Kerala, India), GobMis (Misiones, Argentina), [BOSS Linux](/distribution/boss) (India), Nova (Cuba), Red Star OS (North Korea), and the NixOS-based Sécurix (France) and DAWO (Netherlands).
 - **Government-endorsed or certified:** a company builds the system, and the state certifies it, lists it on an approved-software register or requires agencies to buy domestic software. Examples: Astra Linux, ALT Linux and [ROSA Linux](/distribution/rosa) in Russia; Kylin and UOS in China.
 - **Government-used:** an agency adopts an existing distribution, usually [Ubuntu](/distribution/ubuntu), and customises it for internal use. Examples: GendBuntu at the French Gendarmerie and the former LiMux project in Munich.
 
@@ -111,7 +111,7 @@ The current major release, [Pardus 25 "Bilge"](https://pardus.org.tr/en/pardus-2
 
 ### BOSS Linux
 
-**[BOSS Linux](/distribution/boss)** (Bharat Operating System Solutions) is developed by C-DAC, a research organisation under India's Ministry of Electronics and Information Technology. It is based on Debian and focuses on support for Indian languages. The latest version, **BOSS 10 "Pragya"**, was released in March 2024 with the Cinnamon desktop. BOSS has been promoted for government offices and schools, but it has not achieved wide adoption beyond them. Unlike most Debian derivatives, BOSS does not publish its full source code in a public repository.
+**[BOSS Linux](/distribution/boss)** (Bharat Operating System Solutions) is developed by C-DAC, a research organisation under India's Ministry of Electronics and Information Technology. It is based on Debian and focuses on support for Indian languages. **BOSS 10 "Pragya"** was released in March 2024 with the Cinnamon desktop, and in November 2026 C-DAC quietly added a **BOSS 11.0** image and an updated BOSS 10.2 live image to its downloads page, without release notes. BOSS has been promoted for government offices and schools. Its biggest deployment is in Tamil Nadu, where student laptops under the state's Ulagam Ungal Kaiyil scheme (2026) dual-boot Windows 11 and BOSS, but it has not achieved wide adoption beyond the public sector. Unlike most Debian derivatives, BOSS does not publish its full source code in a public repository.
 
 ### Maya OS
 
@@ -215,6 +215,7 @@ If you are curious, the easiest options are the ones published as free downloads
 
 - **[Pardus](/distribution/pardus):** a polished Debian 13 desktop with Xfce or GNOME, and a good choice for a first look.
 - **[KITE GNU/Linux](/distribution/kite):** shows what a complete education-focused desktop looks like.
+- **[BOSS Linux](/distribution/boss):** a Debian-based desktop from India's C-DAC with Cinnamon and support for Indian languages.
 - **[deepin](/distribution/deepin):** the community base of China's UOS, with its own DDE desktop.
 - **GobLin:** a Devuan-based office desktop that the province of Misiones offers to any government, and to anyone curious about a systemd-free government system.
 - **[ROSA Fresh](/distribution/rosa)** and **openKylin:** for a look at Russian and Chinese desktop design.
