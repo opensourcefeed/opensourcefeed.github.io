@@ -15,10 +15,11 @@ desktops: [gnome, plasma, xfce, cinnamon, mate, cosmic]
 base : [independent]
 description : NixOS is a Linux distribution built on the Nix package manager, offering declarative system configuration, atomic upgrades, and instant rollbacks for developers and power users.
 releases:
+  NixOS 26.11 Zokor: /nixos-26-11-zokor-release/
   NixOS 25.11: https://nixos.org/blog/announcements/2025/nixos-2511
 seo:
   type: SoftwareApplication
-  lastUpdate: 2026-04-08
+  lastUpdate: 2026-12-04
 ---
 
 **NixOS** is a free and open source Linux distribution built around the Nix package manager. Unlike traditional Linux distributions, NixOS uses a declarative configuration model. Users define the entire system state in configuration files, making it straightforward to reproduce the same setup across multiple machines.
@@ -38,6 +39,8 @@ NixOS does not ship with a single default desktop environment. Users can choose 
 ## Release Model
 
 NixOS follows a hybrid release model. Stable releases come out every six months — near the end of May and November — and receive security and bug-fix updates throughout their support window. The rolling `nixos-unstable` branch provides access to the latest packages and desktop environments for users who want cutting-edge software.
+
+The current stable release is [NixOS 26.11 "Zokor"](/nixos-26-11-zokor-release/), announced on December 3, 2026. It ships GNOME 51, Nix 2.35, GCC 16 and LLVM 21, and makes OpenSSH generate post-quantum host keys by default. NixOS 26.05 stops receiving updates after December 31, 2026, so users on that release should plan their upgrade.
 
 ## Software Availability
 
