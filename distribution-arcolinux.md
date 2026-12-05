@@ -7,7 +7,7 @@ type : Linux
 permalink: /distribution/arco
 logo: arcolinux-one-liner.jpg
 preview: arco-linux.jpg
-home_page: https://arcolinux.com/
+home_page: https://web.archive.org/web/20260917182400/https://arcolinux.com/
 desktops: [xfce, openbox, i3]
 base : [arch]
 tagline: Learning Linux in the Arco Way.
@@ -18,7 +18,7 @@ screenshots:
   ArchMerge 6.3.1 Xfce : "https://distroscreens.blogspot.com/2018/01/archmerge-631-xfce-screenshots.html"
 
 stories:
-  ArchMerge evolves into ArcoLinux : "https://arcolinux.info/archmerge-evolves-into-arcolinux/"
+  ArchMerge evolves into ArcoLinux : "https://web.archive.org/web/20260512130822/https://www.arcolinux.info/archmerge-evolves-into-arcolinux/"
 
 releases:
   ArcoLinux 19.12: "/arcolinux-19.12-release/"

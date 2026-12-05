@@ -18,7 +18,7 @@ releases:
   ReactOS 0.4.15: /reactos-0415-release/
   ReactOS 0.4.14: "/reactos-0414-released/"
   ReactOS 0.4.10: "/1-reactos-0.4.10-btrfs-support/"
-  ReactOS 0.4.9 : "../reactos-4.9-released-with-stability-and-usability-improvements/"
+  ReactOS 0.4.9 : "/reactos-4.9-released-with-stability-and-usability-improvements/"
   ReactOS 0.4.8 : "https://open-source-feed.blogspot.com/2018/04/reactos-048-released-with-improved-user.html"
   ReactOS 0.4.7 : "https://www.reactos.org/project-news/reactos-047-released"
 

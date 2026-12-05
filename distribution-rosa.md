@@ -6,7 +6,7 @@ Category: Distribution
 permalink: /distribution/rosa
 logo: rosa-logo.jpeg
 preview: rosa fresh r8.1.jpg
-home_page: https://www.rosalinux.ru/en/
+home_page: https://rosa.ru/
 desktops: [gnome, xfce, plasma, mate, lxqt]
 type: Linux
 base : Independent
@@ -19,7 +19,7 @@ screenshots:
   ROSA Desktop Fresh Plasma 12: /rosa-fresh-plasma-12/
 
 releases:
-  ROSA Desktop Fresh R10 : "https://wiki.rosalab.ru/en/index.php/ROSA_Desktop_Fresh_R10"
+  ROSA Desktop Fresh R10 : "https://web.archive.org/web/20240226110649/http://wiki.rosalab.ru/en/index.php/ROSA_Desktop_Fresh_R10"
   ROSA Fresh R9 LXQt: "https://open-source-feed.blogspot.com/2017/06/rosa-fresh-r9-lxqt-released-it-can.html"
   ROSA Fresh R9 : "https://open-source-feed.blogspot.com/2017/04/rosa-fresh-r9-released-it-will-be.html"
   ROSA Fresh R8.1 : "https://open-source-feed.blogspot.com/2017/03/rosa-fresh-r81-released-latest.html"

@@ -20,7 +20,7 @@ releases:
   feren OS 2019.07: "/ferenos-2019.07-snapshot-screenshots/"
   feren OS 2019.04: "https://ferenos.weebly.com/news/a-new-snapshot-is-now-here-for-feren-os-64-bit-and-32-bit-cinnamon"
   feren OS 2018.10: "/00-ferenos-october-snapshot-brings-significant-improvements/"
-  feren OS 2018.1 : "../feren-os-launches-a-new-snapshot-to-welcome-2018/"
+  feren OS 2018.1 : "/feren-os-launches-a-new-snapshot-to-welcome-2018/"
   feren OS 2017.0 Murdock : "https://open-source-feed.blogspot.com/2017/05/feren-os-20170-murdock-released-based.html"
   feren OS 2017.0 RC (Dead Link): "#"
   feren OS August 2017 : "https://open-source-feed.blogspot.com/2017/08/feren-os-becomes-rolling-distribution.html"

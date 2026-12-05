@@ -31,14 +31,14 @@ releases:
   Kubuntu 20.04 Focal Fossa (Dead Link): "#"
   Kubuntu 19.10 Eoan Ermine: "/1-kubuntu-eoan-screenshots/"
   Kubuntu 18.10 Cosmic Cuttlefish: "/01-kubuntu-18.10-integrates-beatuful-plasma-5.13.5/"
-  Kubuntu 18.04 Bionic Beaver : "https://kubuntu.org/news/kubuntu-18-04-has-been-released/"
-  Kubuntu 17.10 Artful Aardvark : "https://kubuntu.org/news/kubuntu-17-10-artful-aardvark-is-released/"
+  Kubuntu 18.04 Bionic Beaver : "https://web.archive.org/web/20250724123834/https://kubuntu.org/news/kubuntu-18-04-has-been-released/"
+  Kubuntu 17.10 Artful Aardvark : "https://web.archive.org/web/20250811150610/https://kubuntu.org/news/kubuntu-17-10-artful-aardvark-is-released/"
   Kubuntu 17.10 Alpha 1 : "https://open-source-feed.blogspot.com/2017/06/kubuntu-1710-alpha-1-is-available-now.html"
-  Kubuntu 17.04 : "https://kubuntu.org/news/kubuntu-17-04-released/"
+  Kubuntu 17.04 : "https://web.archive.org/web/20251018080948/https://kubuntu.org/news/kubuntu-17-04-released/"
   Kubuntu 17.04 Beta 1 : "https://open-source-feed.blogspot.com/2017/02/kubuntu-1704-beta-1-released-with.html"
 
 stories:
-  Plasma 5.8.5 bugfix release in Xenial and Yakkety Backports now : "https://kubuntu.org/news/plasma-5-8-5-bugfix-release-in-xenial-and-yakkety-backports-now/"
+  Plasma 5.8.5 bugfix release in Xenial and Yakkety Backports now : "https://web.archive.org/web/20251018073346/https://kubuntu.org/news/plasma-5-8-5-bugfix-release-in-xenial-and-yakkety-backports-now/"
 
 reviews :
   "Kubuntu Zesty is shaping to be a perfect distro" : "https://www.dedoimedo.com/computers/kubuntu-zesty-perfect.html"

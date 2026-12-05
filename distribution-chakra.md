@@ -15,7 +15,7 @@ description : Chakra is a semi-rolling GNU/Linux distribution that delivers worl
 image: /assets/images/preview/Goedel3_small.jpg
 
 releases:
-  Chakra Linux 2017.10 Goedel : "https://community.chakralinux.org/t/chakra-2017-10-goedel-released/6693"
+  Chakra Linux 2017.10 Goedel : "https://web.archive.org/web/20211205232416/https://community.chakralinux.org/t/chakra-2017-10-goedel-released/6693"
   Chakra Linux 2017.03 Goedel: https://open-source-feed.blogspot.com/2017/03/chakra-linux-201703-goedel-released.html
 
 stories: 

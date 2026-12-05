@@ -73,7 +73,7 @@ stories:
 reviews:
   "Ubuntu 17.04 is fairly solid, though does not offer anything significant" : "https://open-source-feed.blogspot.com/2017/04/ubuntu-1704-is-fairly-solid-though-does.html"
   "Ubuntu 17.04 Zesty Zapata - Viva la revolucion!" : "https://www.dedoimedo.com/computers/ubuntu-zesty.html"
-  "Ubuntu 17.04 is a good release, except the Horrible DNS Issue (now ‘fixed’)" : "https://www.hecticgeek.com/2017/04/ubuntu-17-04-review/"
+  "Ubuntu 17.04 is a good release, except the Horrible DNS Issue (now ‘fixed’)" : "https://web.archive.org/web/20191123001702/https://www.hecticgeek.com/2017/04/ubuntu-17-04-review/"
   "Comparing Ubuntu 16.10 flavors : Ubuntu, Ubuntu GNOME, Kubuntu and Xubuntu" : https://open-source-feed.blogspot.com/2016/11/comparing-ubuntu-1610-flavors-ubuntu.html
   Why Ubuntu 16.04 LTS is most secure distribution out of the box? : https://open-source-feed.blogspot.com/2016/12/why-ubuntu-1604-lts-is-most-secure.html
 ---

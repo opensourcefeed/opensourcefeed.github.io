@@ -14,7 +14,7 @@ status: Discontinued
 description: "Arya Linux (AryaLinux) was a discontinued source-based Linux distribution and build toolkit derived from LFS and BLFS, offering MATE, Xfce and GNOME editions."
 
 releases:
-  Arya Linux 1.0 Xfce beta : "../arya-linux-1.0-xfce-beta-released/"
+  Arya Linux 1.0 Xfce beta : "/arya-linux-1.0-xfce-beta-released/"
 ---
 
 **Arya Linux** (also written **AryaLinux**) was a source-based GNU/Linux distribution and a collection of build tools and scripts for building your own Linux system from scratch. The scripts were composed from the instructions in the Linux From Scratch (LFS) and Beyond Linux From Scratch (BLFS) books, which automated much of the manual work those books require.

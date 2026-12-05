@@ -27,4 +27,4 @@ Other notable updates/changes in this release includes:
 <li>Made OnionCircuits compatible with the Orca screen reader.</li>
 </ul>
 </blockquote>
-You can also find out [release announcement](https://tails.boum.org/news/version_2.10/index.en.html) in tails website. 
+You can also find out [release announcement](https://tails.net/news/version_2.10/) in tails website. 

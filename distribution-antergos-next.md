@@ -6,7 +6,7 @@ Category: Distribution
 type: Linux
 permalink: /distribution/antergos-next
 logo: antergos-next.webp
-home_page: https://antergos-next.sourceforge.io/
+home_page: https://sourceforge.net/projects/antergos-next/
 desktops: [plasma, cinnamon, xfce, gnome, budgie, deepin, lxqt, openbox, i3]
 base: [arch]
 status: Active

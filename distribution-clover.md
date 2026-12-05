@@ -6,7 +6,7 @@ Category: Distribution
 permalink: /distribution/clover
 logo: clover-logo.png
 preview: cloveros-preview.jpg
-home_page: https://cloveros.org/
+home_page: https://web.archive.org/web/20250418202126/http://cloveros.org/
 tagline: Performance tuned Gentoo
 desktops: [FVWM]
 base : [gentoo]

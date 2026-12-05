@@ -15,7 +15,7 @@ image: /assets/images/preview/ubuntu-unity.jpg
 
 releases:
   Ubuntu Unity 22.10 Kinetic Kudu: /ubuntu-unity-22.10-release/
-  Ubuntu Unity 22.04: "https://ubuntuunity.org/blog/ubuntu-unity-22.04/"
+  Ubuntu Unity 22.04: "https://web.archive.org/web/20230408101716/https://ubuntuunity.org/blog/ubuntu-unity-22.04/"
   Ubuntu Unity 20.10: "/ubuntu-unity-20.10-release/"
 
 screenshots:

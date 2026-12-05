@@ -8,7 +8,7 @@ type : Linux
 permalink: /distribution/tails
 logo: tails-logo-square.png
 preview: tails-preview.png
-home_page: https://tails.boum.org/
+home_page: https://tails.net/
 desktops: [gnome]
 base : [debian]
 image: /assets/images/preview/tails-preview.png
@@ -25,7 +25,7 @@ releases:
   Tails 3.15: "/tails-3.15-screenshots/"
   Tails 3.10.1: "/00-tails-3.10.1-patch-security-issues/"
   Tails 3.9 : "/00-Tails-3.9-released-with-additional-automated-software-installation/"
-  Tails 3.6 : "../tails-3.6-released-with-video-acceleration-driver-api-and-other-updates/"
+  Tails 3.6 : "/tails-3.6-released-with-video-acceleration-driver-api-and-other-updates/"
   Tails 3.1 : "https://open-source-feed.blogspot.com/2017/08/tails-31-released-with-important.html"
   Tails 3.0.1 : "https://open-source-feed.blogspot.com/2017/07/ubuntu-1610-yakkety-yak-reaches-end-of.html"
   Tails 3.0 : "https://open-source-feed.blogspot.com/2017/06/tails-30-released-first-release-based.html"

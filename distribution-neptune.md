@@ -19,8 +19,8 @@ releases:
   Neptune 7.5 Ada: /neptune-7.5-release/
   "Neptune 6.0": "/neptune-6.0-spike-release/"
   "Neptune 5.6": "/1-neptune-5.6-improved-gaming-experience/"
-  "Neptune 5.4" : "../neptune-5.4-released-with-better-dark-theme-and-icon-theme/"
-  "Neptune 5 'Refresh'" : "../neptune-os-5.0-refresh-released-with-updated-debian-base/"
+  "Neptune 5.4" : "/neptune-5.4-released-with-better-dark-theme-and-icon-theme/"
+  "Neptune 5 'Refresh'" : "/neptune-os-5.0-refresh-released-with-updated-debian-base/"
   "Neptune 5" : "https://open-source-feed.blogspot.com/2017/05/neptune-plasma-5-edition-gets-another.html"
   "Neptune OS 4.5.4" : "https://open-source-feed.blogspot.com/2017/04/neptune-os-454-announced-with-linux.html"
   "Neptune OS 4.5.1" : "https://open-source-feed.blogspot.com/2016/05/neptune-os-451-is-available-now.html"

@@ -19,9 +19,9 @@ releases:
   Pop!_OS 26.04 LTS: /pop-os-26-04-lts-release/
   Pop!_OS 24.04 LTS: /pop-os-24-04-lts-released/
   Pop!_OS 21.04: "/popos-21.04-release/"
-  Pop!_OS 20.10: "https://blog.system76.com/post/632781631953027072/whats-new-in-popos-2010"
+  Pop!_OS 20.10: "https://web.archive.org/web/20220213173556/https://blog.system76.com/post/632781631953027072/whats-new-in-popos-2010"
   'Pop!_OS 20.04': "/popos-20.04-release/"
-  'Pop!_OS 18.04': 'https://blog.system76.com/post/179217201328/see-what-changes-have-been-orbiting-popos'
+  'Pop!_OS 18.04': 'https://web.archive.org/web/20220129084106/https://blog.system76.com/post/179217201328/see-what-changes-have-been-orbiting-popos'
 
 screenshots:
   'Pop!_OS 20.04 screenshots': "/popos-20.04-release/"

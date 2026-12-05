@@ -31,5 +31,5 @@ The salient highlights in the Tails 4.25 release are as follows.
 
 Visit the Tails Download page to get the ISO images or USB images.
 
-<a href="https://tails.boum.org/install/download/index.en.html" class="download">Downlaod Tails 4.25 (USB image)</a>
-<a href="https://tails.boum.org/install/download-iso/index.en.html" class="download">Download Tails 4.25 (ISO)</a>
+<a href="https://tails.net/install/download/index.en.html" class="download">Downlaod Tails 4.25 (USB image)</a>
+<a href="https://tails.net/install/download-iso/index.en.html" class="download">Download Tails 4.25 (ISO)</a>

@@ -16,7 +16,7 @@ purchase:
 description : Puppy Linux is a family of relatively small sized GNU/Linux distributions having common principles, built using the same set of tools.
 
 releases:
-  Puppy Linux 7.5 Xenialpup : "../puppy-linux-75-xenialpup-released/"
+  Puppy Linux 7.5 Xenialpup : "/puppy-linux-75-xenialpup-released/"
 
 ---
 **Puppy Linux** is a family of relatively small sized GNU/Linux distributions having common principles, built using the same set of tools. It ships with a unique set of applications and configurations to provide a consistent user experience, across the distributions.

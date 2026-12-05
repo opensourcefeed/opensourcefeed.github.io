@@ -7,7 +7,7 @@ type : Linux
 permalink: /distribution/uruk
 logo: uruk.svg
 preview: uruk1.0.jpg
-home_page: https://urukproject.org/dist/en.html
+home_page: https://web.archive.org/web/20250826212845/https://www.urukproject.org/dist/en.html
 desktops: [mate]
 base : [PureOS]
 image: /assets/images/preview/uruk1.0.jpg
@@ -18,7 +18,7 @@ description : "Uruk GNU/Linux is a 100% libre OS with the objective of providing
 releases:
   Uruk 3.0: /uruk-3.0-release/
   "Uruk 2.0 Xfce edition" : "/uruk-20-xfce-edition-is-available-now/"
-  "Uruk GNU/Linux 2.0" : "../uruk-gnu-linux-20-released/"
+  "Uruk GNU/Linux 2.0" : "/uruk-gnu-linux-20-released/"
 
 screenshots:
   Uruk 3.0: /uruk-3.0-release/

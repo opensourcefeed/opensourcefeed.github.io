@@ -6,7 +6,7 @@ Category: Distribution
 permalink: /distribution/ubuntugnome
 logo: ubuntugnome.png
 preview: ubuntugnome-preview.jpg
-home_page: https://ubuntugnome.org/
+home_page: https://web.archive.org/web/20260224042043/https://ubuntugnome.org/
 desktops: [gnome]
 base : [ubuntu]
 description : Ubuntu GNOME was an official community flavor of Ubuntu featuring vanilla GNOME shell. Stories, reviews and screenshots of Ubuntu GNOME.

@@ -6,7 +6,7 @@ Category: Desktop
 permalink: /desktop/lxde
 logo: lxde-logo.svg
 preview: lxde-preview.jpg
-home_page: https://www.lxde.org/
+home_page: http://lxde.org/
 tagline: Desktop environment for all
 description : "LXDE (abbreviation for Lightweight X11 Desktop Environment) is a lightweight, modular, traditional desktop environment for Unix-like operating systems. Stories and updates of LXDE desktop environment"
 ---

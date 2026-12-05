@@ -15,8 +15,8 @@ description: "TrueOS (formerly known as PC-BSD or BSD) was a BSD distribution th
 status : Discontinued
 
 releases:
-  TrueOS 18.03: "../TrueOS-2018.03-STABLE-released-with-updated-ecosystem-to-fight-meltdown-and-spectre-issues/"
-  TrueOS 17.12: "../trueos-1712-released-with-improved-stability/"
+  TrueOS 18.03: "/TrueOS-2018.03-STABLE-released-with-updated-ecosystem-to-fight-meltdown-and-spectre-issues/"
+  TrueOS 17.12: "/trueos-1712-released-with-improved-stability/"
   TrueOS 2017.04.24 : "https://open-source-feed.blogspot.com/2017/04/trueos-stable-update-20170424-is.html"
   PC-BSD 10.3: "https://open-source-feed.blogspot.com/2016/04/pc-bsd-103-release-announced.html"
   PC-BSD 10.2: "https://open-source-feed.blogspot.com/2016/03/pc-bsd-102-release-screenshot-tour.html"

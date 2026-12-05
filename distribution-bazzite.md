@@ -55,7 +55,7 @@ Steam and Lutris come pre-installed, and other storefronts are supported through
 ## Who it's for
 
 - **Steam Deck owners who also have a gaming PC or HTPC** and want the same Gaming Mode workflow everywhere.
-- **Handheld PC owners** (ROG Ally, Legion Go and similar x86 devices) looking for a SteamOS alternative with broader hardware support than Valve offers. ARM-based handhelds aren't covered — the project points those users to [Armada](https://armada.aliceroux.dev/) instead.
+- **Handheld PC owners** (ROG Ally, Legion Go and similar x86 devices) looking for a SteamOS alternative with broader hardware support than Valve offers. ARM-based handhelds aren't covered — the project points those users to Armada instead.
 - **Anyone who wants an immutable desktop** with gaming defaults already configured, rather than building the same stack manually on plain Fedora or Arch.
 - **Users who want Secure Boot and full-disk encryption** out of the box: Bazzite ships SELinux, signed container images, Secure Boot support and LUKS encryption with optional TPM-backed unlocking.
 

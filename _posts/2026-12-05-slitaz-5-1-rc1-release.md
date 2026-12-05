@@ -11,7 +11,7 @@ image: /assets/images/post-images/slitaz/slitaz-5-1-rc1-release.webp
 
 ![SliTaz 5.1-RC1 live desktop showing the new Cocon panel and apps](/assets/images/post-images/slitaz/slitaz-5-1-rc1-release.webp)
 
-SliTaz is a small Linux distribution built for old and low-memory machines, and it has been slow to ship stable releases. The last stable version, 4.0, came out in [April 2012](https://www.slitaz.org/bs/news/2012.php). The project has since been rebuilding every package from scratch to bring back a Stable plus Cooking model, and this candidate comes out of that work. If you run SliTaz on a spare laptop, a USB stick or a rescue disk, this is the build to test now. If you need a stable system today, wait for the final release.
+SliTaz is a small Linux distribution built for old and low-memory machines, and it has been slow to ship stable releases. The last stable version, 4.0, came out in [April 2012](https://www.slitaz.org/en/news/2012.php). The project has since been rebuilding every package from scratch to bring back a Stable plus Cooking model, and this candidate comes out of that work. If you run SliTaz on a spare laptop, a USB stick or a rescue disk, this is the build to test now. If you need a stable system today, wait for the final release.
 
 ## What's new in SliTaz 5.1-RC1?
 
@@ -65,4 +65,4 @@ If you want other small distributions to compare, see our coverage of [Tiny Core
 - [SliTaz 5.1 release notes](https://doc.slitaz.org/releases/5.1/relnotes.en.html)
 - [SliTaz download page](https://www.slitaz.org/en/get/)
 - [SliTaz home page](https://www.slitaz.org/en)
-- [SliTaz news archive, 2012](https://www.slitaz.org/bs/news/2012.php)
+- [SliTaz news archive, 2012](https://www.slitaz.org/en/news/2012.php)

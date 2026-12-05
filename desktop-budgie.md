@@ -6,7 +6,7 @@ Category: Desktop
 permalink: /desktop/budgie
 logo: budgie-logo.png
 preview: budgie-preview.jpg
-home_page: https://blog.buddiesofbudgie.org/
+home_page: https://buddiesofbudgie.org/
 description: Budgie is a contemporary desktop environment known for its chic design, ease of use, and productivity. Stay informed on Budgie desktop news and updates.
 image: /assets/images/preview/budgie-preview.jpg
 
@@ -16,7 +16,7 @@ stories:
   "Budgie Desktop is getting it's own website" : "https://open-source-feed.blogspot.com/2016/12/budgie-desktop-is-getting-its-own.html"
 
 releases:
-  Budgie Desktop 10.7: "https://blog.buddiesofbudgie.org/budgie-10-7-released/"
+  Budgie Desktop 10.7: "https://buddiesofbudgie.org/blog/budgie-10-7-released"
   "Budgie Desktop 10.4 released; Implements long awaited features" : "https://open-source-feed.blogspot.com/2017/08/budgie-desktop-104-released-implements.html"
   "Budgie Desktop 10.3.x released; Fixes long standing issues and introduces essential features " : "https://open-source-feed.blogspot.com/2017/04/budgie-desktop-103x-released-fixes-long.html"
   "Budgie 10.2.9 released; A quick bug fix release" : "https://open-source-feed.blogspot.com/2016/12/budgie-1029-released-quick-bug-fix.html"

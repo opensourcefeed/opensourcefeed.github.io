@@ -22,8 +22,8 @@ releases:
   EndeavourOS Ganymede: /endeavouros-ganymede-release/
   EndeavourOS Mercury: /endeavouros-mercury-release/
   EndeavourOS Neo Galileo: /endeavoros-20240125-release/
-  EndeavourOS Atlantis Neo: "https://endeavouros.com/news/happy-holidays-atlantis-neo-has-arrived/" 
-  EndeavourOS Atlantis Orbit: "https://endeavouros.com/news/the-atlantis-release-is-in-orbit/"
+  EndeavourOS Atlantis Neo: "https://web.archive.org/web/20260820213927/https://endeavouros.com/news/happy-holidays-atlantis-neo-has-arrived/" 
+  EndeavourOS Atlantis Orbit: "https://web.archive.org/web/20260730150754/https://endeavouros.com/news/the-atlantis-release-is-in-orbit/"
 
 telegram : 
   Group: "https://t.me/EndeavourOS"

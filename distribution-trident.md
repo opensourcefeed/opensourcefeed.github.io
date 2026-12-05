@@ -6,7 +6,7 @@ Category: Distribution
 permalink: /distribution/trident
 type: BSD
 logo: trident-logo.png
-home_page: https://www.project-trident.org
+home_page: https://web.archive.org/web/20220306034255/https://project-trident.org/
 desktops: [lumina]
 base : [trueos, void]
 preview: trident.jpg
@@ -28,4 +28,4 @@ Initially conceived as a continuation of the TrueOS desktop edition, Project Tri
 
 Lumina served as the default desktop environment for Project Trident, offering a simple and functional desktop environment developed by the TrueOS team.
 
-In October 2019, the Project Trident team announced [their plan](https://project-trident.org/post/os_migration/) to switch the existing TrueOS foundation to Void Linux. This transition was completed in February of 2020 when the first official release using Void Linux was published. However, with the discontinuation of Project Trident in March 2022, these plans have been discontinued as well.
+In October 2019, the Project Trident team announced [their plan](https://web.archive.org/web/20211129173726/https://project-trident.org/post/os_migration/) to switch the existing TrueOS foundation to Void Linux. This transition was completed in February of 2020 when the first official release using Void Linux was published. However, with the discontinuation of Project Trident in March 2022, these plans have been discontinued as well.
