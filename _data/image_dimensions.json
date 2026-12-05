@@ -456,6 +456,10 @@
       "w": 114,
       "h": 128
     },
+    "slitaz-logo.png": {
+      "w": 80,
+      "h": 80
+    },
     "solus-logo.png": {
       "w": 148,
       "h": 148
@@ -973,6 +977,10 @@
     "slax.jpg": {
       "w": 800,
       "h": 450
+    },
+    "slitaz-preview.webp": {
+      "w": 1024,
+      "h": 640
     },
     "solus-preview.jpg": {
       "w": 1024,
