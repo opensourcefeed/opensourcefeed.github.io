@@ -53,7 +53,7 @@ screenshots:
   Kali Linux 2019.4: "/1-kali-2019.4-screens/"
 
 related:
-  Parrot Security OS: https://www.parrotsec.org/
+  Parrot OS: /distribution/parrot
   BlackArch Linux: https://blackarch.org/
 
 faq:

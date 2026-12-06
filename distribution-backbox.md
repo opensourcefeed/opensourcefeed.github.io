@@ -26,7 +26,7 @@ screenshots:
 
 related:
   Kali Linux: /distribution/kali
-  Parrot Security OS: https://www.parrotsec.org/
+  Parrot OS: /distribution/parrot
 
 faq:
   "What is BackBox Linux used for?": "BackBox Linux is used for penetration testing, vulnerability assessment, digital forensics, and security training. It ships with a curated set of tools for network, web application, and wireless testing."

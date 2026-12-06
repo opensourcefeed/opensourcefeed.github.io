@@ -352,6 +352,10 @@
       "w": 253,
       "h": 90
     },
+    "parrot-logo.svg": {
+      "w": 175,
+      "h": 175
+    },
     "parsix-logo.png": {
       "w": 200,
       "h": 75
@@ -873,6 +877,10 @@
     "pardus-preview.jpg": {
       "w": 1024,
       "h": 576
+    },
+    "parrot-preview.jpg": {
+      "w": 1330,
+      "h": 833
     },
     "parsix preview.jpg": {
       "w": 1024,
