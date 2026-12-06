@@ -9,7 +9,7 @@ image: /assets/images/post-images/deskmorph/deskmorph-0-1-release.webp
 
 **Tahrik Studio** released DeskMorph 0.1.1 on December 6, 2026, the first public version of its desktop look switcher for GNOME. DeskMorph changes the theme, icons, cursor, fonts, wallpaper, panels, taskbar, dock and start menu together, so your desktop can look like macOS, Windows 11, Windows XP, Windows 98 or GNOME 2-era Ubuntu. Your original desktop is saved first, and one click brings it back.
 
-![DeskMorph 0.1 on GNOME showing the Luna look with a Windows XP-style start menu and taskbar](/assets/images/post-images/deskmorph/deskmorph-0-1-release.webp)
+![DeskMorph 0.1 desktop looks for GNOME: Luna, Cupertino, Redmond 11, Classic 98, Human and the original GNOME desktop](/assets/images/post-images/deskmorph/deskmorph-0-1-release.webp)
 
 Theming GNOME by hand means a GTK theme, an icon pack, a cursor theme, fonts and four or five Shell extensions, each with its own settings. Undoing all of that later is harder still. DeskMorph wraps the whole job into one app and keeps a way back, which makes it a low-risk way to try a different layout. It suits people moving from Windows or macOS who want a familiar desktop, and anyone who misses an older look. The app is new, so expect rough edges outside its main test platform, Debian 13 with GNOME 48.
 
