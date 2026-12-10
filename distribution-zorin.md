@@ -8,16 +8,18 @@ type : Linux
 permalink: /distribution/zorin
 logo: zorin.png
 preview: zorin-os-preview.jpg
-preview_caption: Zorin OS desktop screenshot showing GNOME desktop
+preview_caption: Zorin OS desktop with the Zorin Menu open in a Windows-like layout
 image: /assets/images/preview/zorin-os-preview.jpg
-home_page: https://zorinos.com
+home_page: https://zorin.com/os/
 desktops: [gnome, xfce]
 base : [ubuntu]
 blog: https://blog.zorin.com/
+last_modified_at: 2026-12-10
 
-description : Explore Zorin OS features, editions, and system requirements. A beginner-friendly Linux alternative to Windows and macOS.
+description : "Zorin OS 18.2 guide: Ubuntu 24.04-based Linux for Windows and macOS switchers. Compare Core, Lite, Education and Pro, system requirements and download."
 
 releases:
+  Zorin OS 18.2: /zorin-os-18-2-release/
   Zorin OS 18.1: /zorin-os-18-1-release/
   Zorin OS 18: /zorin-os-18-release/
   Zorin OS 18 BETA: /zorin-os-18-beta-test-the-beta-today/
@@ -58,108 +60,109 @@ screenshots:
   Zorin OS 12.2 : "https://distroscreens.blogspot.com/2017/09/zorin-os-122-screenshots.html"
   Zorin OS 12 Core : "https://distroscreens.blogspot.com/2016/12/zorin-os-12-core-screenshots.html"
 
+related:
+  Ubuntu: /distribution/ubuntu
+  Linux Mint: /distribution/linuxmint
+  elementary OS: /distribution/elementary
+  Ubuntu-based distributions: /distribution/ubuntu-based/
+
+faq:
+  "Is Zorin OS free?": "The Core and Education editions are free to download and use, and so is Lite. Zorin OS Pro is a one-time purchase, not a subscription. It adds eight extra desktop layouts, a bundle of creative and productivity apps, and installation support."
+  "Which Zorin OS edition should I download?": "Most people should start with Core. Pick Education for a school or a student's PC, Lite for an older computer with little RAM, and Pro if you want layouts such as the macOS-like or Windows 11-like ones and a larger set of preinstalled apps."
+  "What are the minimum system requirements for Zorin OS?": "Zorin lists a 1 GHz dual-core 64-bit Intel or AMD processor, 2 GB of RAM and an 800 x 600 display. Storage needs depend on the edition: 15 GB for Core, 35 GB for Education and 45 GB for Pro. Apple silicon Macs and ARM-based Surface devices are not supported."
+  "Can Zorin OS run Windows applications?": "Many of them. Double-click an .exe or .msi installer and Zorin OS offers to install Windows App Support, which uses the Wine compatibility layer. Not every Windows program works. For popular apps, Zorin OS may suggest a native Linux version or a Linux alternative instead."
+  "What is Zorin OS 18 based on, and how long is it supported?": "Zorin OS 18 is built on Ubuntu 24.04 LTS. Zorin OS 18.2 ships Linux kernel 7.0, and the 18 series gets updates and security patches until June 2029."
+  "Is Zorin OS Lite still available?": "Yes. Zorin OS 18.2 Lite uses the Xfce desktop and is supported until at least June 2029. Zorin has said Lite will be discontinued from Zorin OS 19 onward."
+  "Is Zorin OS better than Linux Mint for Windows users?": "Both are Ubuntu-based and work well for people leaving Windows. Zorin OS focuses on switchable layouts that mimic Windows and macOS and on guided Windows app support. Linux Mint offers a traditional Cinnamon, MATE or Xfce desktop and has no paid edition."
+
 seo:
   type: SoftwareApplication
   "applicationCategory": "OperatingSystem"
   "operatingSystem": "Linux"
 ---
 
-**Zorin OS** is an [Ubuntu-based](/distribution/ubuntu) Linux distribution designed for desktop users. It focuses on providing a familiar user interface and a straightforward setup process, particularly for those transitioning from Windows or macOS.
+**Zorin OS** is an [Ubuntu-based](/distribution/ubuntu) Linux distribution built for people moving from Windows or macOS. It is developed by Zorin Group in Ireland. Its main selling points are a desktop that can be made to look like the system you already know, and built-in help for running or replacing Windows software.
 
-The system uses the **Zorin Desktop**, a customized environment based on [GNOME](/desktop/gnome). It supports multiple layout options that resemble common desktop interfaces, allowing users to select a layout that matches their preferences.
+The current release is **Zorin OS 18.2**, released on 9 December 2026. It is built on Ubuntu 24.04 LTS, ships Linux kernel 7.0, and is supported until June 2029. The Core, Education and Pro editions use a customised [GNOME](/desktop/gnome) desktop. Lite uses [Xfce](/desktop/xfce).
 
-## Key Features of Zorin OS
+## Who Zorin OS is for
 
-- Multiple desktop layouts inspired by Windows, macOS, and GNOME  
-- Clean and consistent user interface  
-- Support for a range of desktop applications, including some Windows software  
-- Security updates and package compatibility through its Ubuntu base  
-- Availability of lightweight editions for older hardware  
+Zorin OS suits:
 
-Zorin OS provides a pre-configured desktop environment while allowing users to adjust appearance and system settings as needed.
+- **Windows 10 users** whose PCs cannot run Windows 11 and who want to keep using their hardware
+- **Linux newcomers** who want graphical tools for everyday tasks instead of the terminal
+- **Schools and students**, through the Education edition
+- **Owners of older or low-RAM PCs**, through the Lite edition
 
-## Desktop Layouts and Customization
+If you already know Linux and want a stock desktop or a rolling release, plain [Ubuntu](/distribution/ubuntu) or a distribution from our [Ubuntu-based list](/distribution/ubuntu-based/) may suit you better.
 
-Zorin OS includes several layout options that can be changed through system settings. These layouts modify the panel, menu style, and overall interface structure.
+## Key features of Zorin OS
 
-Customization options include:
-- Adjusting panel position and behavior  
-- Switching themes and visual styles  
-- Managing system appearance without requiring command-line tools  
+- **Zorin Appearance:** switch the whole desktop layout (panel, menu and window controls) from one app
+- **Windows App Support:** install many `.exe` and `.msi` programs with a double-click, using the Wine compatibility layer
+- **Windows installer detection:** when you launch a known Windows installer, Zorin OS points you to a native Linux version or an alternative. As of 18.2, the database covers more than 430 apps.
+- **Advanced window tiling:** drag a window to the top of the screen to pick a tiling layout, or create your own layouts
+- **Web Apps:** turn websites such as Microsoft 365 or Google Docs into desktop apps that appear in the menu
+- **Zorin Connect:** link an Android phone to share files, notifications and the clipboard
+- **Wide app support:** install software from APT, Flatpak (Flathub), Snap, `.deb` packages and AppImages through the Software store
 
-These features allow users to modify the interface without extensive configuration.
+## Desktop layouts in Zorin OS
 
-## Editions of Zorin OS
+Layouts are the main difference between Zorin OS and a regular GNOME desktop. Core includes four:
 
-Zorin OS is available in multiple editions:
+| Layout | Edition |
+|---|---|
+| Windows-like, Windows List-like, Touch, GNOME Shell-like | Core, Education, Pro |
+| macOS-like, Windows 11-like, Windows Classic-like, ChromeOS-like, Ubuntu-like, elementary OS-like, Cinnamon-like, Compact panel | Pro only |
 
-- **Zorin OS Core** – Standard edition for general desktop use  
-- **Zorin OS Lite** – Designed for lower-spec systems using the [Xfce](/desktop/xfce) desktop environment  
-- **Zorin OS Education** – Includes software commonly used in educational environments  
-- **Zorin OS Pro** – Paid edition with additional layouts and pre-installed applications  
+You can change the layout at any time in Zorin Appearance. The same app also sets the theme, accent colour, fonts and panel behaviour without any command-line work.
 
-All editions are based on the same core system, with differences in included features and target use cases.
+## Zorin OS editions compared
 
-## System Requirements
+| Edition | Desktop | Price | Best for |
+|---|---|---|---|
+| **Core** | GNOME (Zorin Desktop) | Free | Most home and office users |
+| **Education** | GNOME (Zorin Desktop) | Free | Schools, teachers and students |
+| **Lite** | Xfce | Free | Older PCs with limited RAM |
+| **Pro** | GNOME (Zorin Desktop) | One-time payment | Users who want the premium layouts and a larger app bundle |
 
-System requirements vary depending on the edition:
+**Pro** adds the eight premium layouts listed above and preinstalled apps for creative work and productivity, such as Kdenlive, Inkscape, GIMP, Blender, Ardour and Deskflow. It also includes installation support from the Zorin team. **Education** adds learning tools, and in Zorin OS 18 these include Gradebook, Spedread and TurboWarp. Lite is also available as Pro Lite and Education Lite.
 
-**Zorin OS Core:**
-- 2 GHz dual-core processor  
-- 2 GB RAM (4 GB recommended)  
-- 15 GB storage  
+Zorin has said that Lite will be discontinued from Zorin OS 19 onward. Zorin OS 18 Lite remains supported until at least June 2029.
 
-**Zorin OS Lite:**
-- 1 GHz processor  
-- 1 GB RAM  
-- 10 GB storage  
+## Zorin OS system requirements
 
-The Lite edition is intended for older hardware, while Core targets more recent systems.
+Zorin lists these minimum specifications for Zorin OS 18:
 
-## Zorin OS and Ubuntu
+| Component | Minimum |
+|---|---|
+| Processor | 1 GHz dual-core, Intel or AMD 64-bit |
+| Memory | 2 GB RAM |
+| Storage | 15 GB (Core), 35 GB (Education), 45 GB (Pro) |
+| Display | 800 x 600 |
 
-Zorin OS is built on Ubuntu and uses its repositories and update infrastructure.
+Lite is designed for computers with less memory than the other editions need. <!-- VERIFY: Zorin does not publish separate Lite minimums on its current requirements page; older docs listed 1 GB RAM and 10 GB storage. --> Zorin OS does not run natively on Apple silicon Macs or on ARM-based Surface devices.
 
-- **Zorin OS** provides a pre-configured desktop environment with layout options and bundled applications  
-- **Ubuntu** offers a more standard GNOME-based setup with broader use across desktop and server environments  
+## Zorin OS versions and support
 
-Both systems share underlying technologies but differ in default configuration and user interface design.
+| Version | Base | Released | Supported until |
+|---|---|---|---|
+| Zorin OS 18 (current: 18.2) | Ubuntu 24.04 LTS | 14 October 2025 | June 2029 |
+| Zorin OS 17 (last: 17.3) | Ubuntu 22.04 LTS | December 2023 | June 2027 |
 
-## Use Cases
+Point releases add newer kernels, drivers and apps. [Zorin OS 18.1](/zorin-os-18-1-release/) brought back the Lite edition, and [Zorin OS 18.2](/zorin-os-18-2-release/) moved to Linux 7.0 and made Brave Origin the default browser on new installs. Zorin OS 17 users can upgrade to 18 in place without erasing their files.
 
-Zorin OS is commonly used in the following scenarios:
+## Zorin OS vs Ubuntu and Linux Mint
 
-- Desktop systems requiring a graphical interface similar to Windows or macOS  
-- Users exploring Linux for general-purpose computing  
-- Educational environments using pre-installed learning tools  
-- Older systems running the Lite edition  
+- **Zorin OS vs [Ubuntu](/distribution/ubuntu):** Zorin OS uses Ubuntu's LTS base and repositories, so most Ubuntu software and guides apply. It adds layout switching, Windows App Support, extra apps and a more polished first-run experience. Ubuntu ships a single stock GNOME layout and also offers server and cloud editions.
+- **Zorin OS vs [Linux Mint](/distribution/linuxmint):** both are Ubuntu-based and popular with former Windows users. Mint offers Cinnamon, MATE and Xfce and has no paid tier. Zorin OS offers layouts that copy Windows and macOS and a guided path for Windows software.
+- **Zorin OS vs [elementary OS](/distribution/elementary):** both aim for a polished desktop. elementary OS has its own Pantheon desktop with a macOS-inspired design, while Zorin OS lets you choose between several layouts.
 
-The distribution is positioned as a general-purpose desktop operating system.
+## How to download and install Zorin OS
 
-## Download and Installation
+1. Download Core, Education or Pro from the [official Zorin OS download page](https://zorin.com/os/download/). Lite has its own [download page](https://help.zorin.com/docs/getting-started/getting-zorin-os-lite/).
+2. Write the ISO to a USB flash drive with [balenaEtcher](https://etcher.balena.io/), the tool Zorin recommends. Core and Lite need a 4 GB drive; Pro and Education need 16 GB.
+3. Boot from the USB to try Zorin OS in a live session, then run the installer. You can replace Windows or install Zorin OS alongside it.
+4. After installation, open **Zorin Appearance** to choose a layout and **Software Updater** to install the latest updates.
 
-Zorin OS can be downloaded from its official website. Installation is performed using a graphical installer similar to other Ubuntu-based distributions.
-
-After installation, users can configure layout preferences, install additional software, and update the system using standard package management tools.
-
-[Download Zorin OS](https://zorin.com/os/download/)
-
-## Technical Overview
-
-Zorin OS is based on Ubuntu and benefits from its release cycle, security updates, and software repositories. It supports a wide range of hardware and applications commonly available for Linux systems.
-
-The desktop environment is modular, allowing users to adjust layouts, themes, and default applications without affecting the underlying system.
-
-## Frequently Asked Questions
-
-**Is Zorin OS free?**  
-Zorin OS Core, Lite, and Education editions are available at no cost. Zorin OS Pro is a paid edition.
-
-**Is Zorin OS suitable for beginners?**  
-Zorin OS includes a pre-configured interface and graphical tools, which may be useful for users new to Linux.
-
-**Can Zorin OS run Windows applications?**  
-Zorin OS includes compatibility tools that allow some Windows applications to run, depending on software support.
-
-**Is Zorin OS lightweight?**  
-The Lite edition is designed for systems with lower hardware specifications, while other editions require more resources.
+Zorin's [installation guide](https://help.zorin.com/docs/getting-started/install-zorin-os/) covers each step in detail, including backing up your files first.
