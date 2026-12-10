@@ -51,7 +51,8 @@ Thank you for your interest in writing for our blog. If you want to **write for 
 
 ## 6. Publishing Fee
 
-* Standard fee: **$40 USD per post**.
+* Guest post publishing (you supply the article): **$50 USD per post**.
+* Article writing and publishing (we write the article for you): **$100 USD per post**.
 * Discounted pricing applies only to existing long‑term partners.
 * Payment options include PayPal or supported creator platforms.
 * Please complete payment within **one week after publishing** to avoid removal.
