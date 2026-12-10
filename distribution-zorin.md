@@ -16,7 +16,7 @@ base : [ubuntu]
 blog: https://blog.zorin.com/
 last_modified_at: 2026-12-10
 
-description : "Zorin OS 18.2 guide: Ubuntu 24.04-based Linux for Windows and macOS switchers. Compare Core, Lite, Education and Pro, system requirements and download."
+description : "Zorin OS is Ubuntu-based Linux for Windows and macOS switchers. Compare Core, Lite, Education and Pro editions, system requirements and download."
 
 releases:
   Zorin OS 18.2: /zorin-os-18-2-release/
