@@ -8,111 +8,148 @@ permalink: /distribution/freebsd
 logo: freebsd-logo.png
 home_page: https://www.freebsd.org
 base: Independent
-tagline: Powering servers, desktops, cloud infrastructure, and embedded systems
-description: "Learn about FreeBSD, a Unix-like operating system known for reliability, security, ZFS support, and advanced networking capabilities."
+tagline: BSD-licensed Unix-like OS for servers, storage and networking
+description: "FreeBSD guide: OpenZFS, jails, bhyve, the current 15.2 release and support dates, supported hardware, installation and desktop options."
+last_modified_at: 2026-12-15
 
 releases:
-FreeBSD 14.5: /freebsd-14-5-released/
-FreeBSD 15.1: /freebsd-15-1-released/
-FreeBSD 14.4: /freebsd-14-4-released/
-FreeBSD 15.0: /freebsd-15-0-released/
-FreeBSD 12.3: "/freebsd-123-has-been-released/"
-FreeBSD 11.2: "https://open-source-feed.blogspot.com/2018/06/freebsd-112-released-with-updated-gnome.html"
-FreeBSD 11.1: "https://open-source-feed.blogspot.com/2017/07/freebsd-111-released-with-support-for.html"
-FreeBSD 11.0: "https://open-source-feed.blogspot.com/2016/10/freebsd-110-release-is-available-now.html"
-FreeBSD 11.0-RC3: "https://open-source-feed.blogspot.com/2016/09/freebsd-110-rc3-released.html"
-FreeBSD 11.0-RC1: "https://open-source-feed.blogspot.com/2016/08/freebsd-110-rc1-released.html"
-FreeBSD 11.0 Alpha 4: "https://open-source-feed.blogspot.com/2016/06/freebsd-110-alpha-4-is-available-now.html"
+  FreeBSD 15.2: /freebsd-15-2-released/
+  FreeBSD 15.1: /freebsd-15-1-released/
+  FreeBSD 14.5: /freebsd-14-5-released/
+  FreeBSD 15.0: /freebsd-15-0-released/
+  FreeBSD 14.4: /freebsd-14-4-released/
+  FreeBSD 12.3: /freebsd-123-has-been-released/
+  FreeBSD 11.2: "https://open-source-feed.blogspot.com/2018/06/freebsd-112-released-with-updated-gnome.html"
+  FreeBSD 11.1: "https://open-source-feed.blogspot.com/2017/07/freebsd-111-released-with-support-for.html"
+  FreeBSD 11.0: "https://open-source-feed.blogspot.com/2016/10/freebsd-110-release-is-available-now.html"
+  FreeBSD 11.0-RC3: "https://open-source-feed.blogspot.com/2016/09/freebsd-110-rc3-released.html"
+  FreeBSD 11.0-RC1: "https://open-source-feed.blogspot.com/2016/08/freebsd-110-rc1-released.html"
+  FreeBSD 11.0 Alpha 4: "https://open-source-feed.blogspot.com/2016/06/freebsd-110-alpha-4-is-available-now.html"
+
+faq:
+  "Is FreeBSD a Linux distribution?": "No. FreeBSD is a separate Unix-like operating system descended from BSD Unix. It has its own kernel, C library and userland, all developed together by the FreeBSD Project. Much Linux software is available for FreeBSD as packages, and an optional compatibility layer can run many unmodified Linux binaries."
+  "Is FreeBSD free to use commercially?": "Yes. FreeBSD is free to download and use, and the base system is released under the two-clause BSD license. It lets companies modify FreeBSD and ship it in their own products without publishing their changes."
+  "Which FreeBSD version should I install?": "For a new install, use the current production release, FreeBSD 15.2 (released 15 December 2026). Choose the 14.x branch (currently 14.5) only if you need 32-bit x86 (i386) support or software that has not yet been tested on 15.x."
+  "How long is a FreeBSD release supported?": "Each point release is supported until three months after the next point release on the same branch. FreeBSD 15.2 is supported until 30 September 2027. Starting with FreeBSD 15, each stable branch is supported for four years from its .0 release; the 15.x branch is expected to reach end of life on 31 December 2029."
+  "Can FreeBSD run Linux applications?": "Often, yes. FreeBSD's optional Linux binary compatibility layer, known as the Linuxulator, runs many unmodified Linux programs. Dynamically linked programs also need a Linux userland installed under /compat/linux. Native FreeBSD packages are usually the better choice when one exists."
+  "Is FreeBSD good for desktop use?": "It can be, but it takes more setup than most Linux distributions. The FreeBSD installer sets up a base system without a graphical desktop, so you add a display server and a desktop such as KDE Plasma, GNOME or Xfce from packages afterwards. GhostBSD and NomadBSD offer a ready-to-use FreeBSD-based desktop instead."
 ---
 
-**FreeBSD** is a free and open-source Unix-like operating system derived from the Berkeley Software Distribution (BSD). The project is known for its focus on stability, performance, security, and long-term maintainability. Unlike many operating systems that assemble components from numerous independent projects, FreeBSD develops and releases its kernel, core utilities, and base system as a unified platform.
+**FreeBSD** is a free, open-source, Unix-like operating system descended from BSD, the version of Unix developed at the University of California, Berkeley. It is best known as a server and storage platform: it ships OpenZFS, jails and the bhyve hypervisor in the base system, three firewalls, and a permissive two-clause BSD license that lets companies build products on it without releasing their changes.
 
-Originally released in 1993, FreeBSD has become one of the most widely used BSD operating systems. It powers everything from personal workstations and home servers to cloud infrastructure, storage appliances, and networking equipment.
+The project began in 1993 as a set of patches for 386BSD, and FreeBSD 1.0 shipped in December 1993. Later releases were rebased on 4.4BSD-Lite. More than three decades on, FreeBSD is one of the most widely used BSD systems and the base for several other projects, including [GhostBSD](/distribution/ghostbsd) and [NomadBSD](/distribution/nomad).
 
-## Why FreeBSD?
+## How FreeBSD differs from Linux
 
-FreeBSD has earned a strong reputation among system administrators, developers, and infrastructure operators because of its consistent design and mature feature set.
+A Linux distribution combines the Linux kernel with a userland gathered from many independent projects. FreeBSD instead develops the **base system** (kernel, C library, core utilities, boot loader and system configuration) as one source tree, versioned and released together. Third-party software such as desktops, web servers and databases lives outside the base system, in the Ports Collection.
 
-Some of its most notable strengths include:
+This split has practical consequences:
 
-* A high-performance networking stack.
-* Native support for OpenZFS.
-* Jails for lightweight application isolation.
-* A large collection of open-source software.
-* A permissive BSD license suitable for commercial and open-source use.
-* Long-term stability and predictable system behavior.
+- **Predictable upgrades.** The base system is upgraded as a unit, separately from your applications, so updating Nginx or Python does not touch the kernel, and the reverse.
+- **Consistent documentation.** The FreeBSD Handbook and the manual pages describe the same code that ships in the release.
+- **A different license.** The Linux kernel is GPL-licensed. FreeBSD's base system uses the two-clause BSD license, which does not require derived works to publish their source code.
+- **Different configuration.** Services are managed through `rc.conf` and `service` rather than systemd, and the default shell, file layout and tools follow BSD conventions.
 
-These characteristics make FreeBSD a popular choice for deployments where reliability is more important than frequent changes.
+FreeBSD is not a Linux distribution, but much of the same open-source software runs on both. For other BSD systems, see [NetBSD](/distribution/netbsd), [DragonFly BSD](/distribution/dragonfly) and the full [BSD operating systems list](/distribution/bsd/).
 
-## OpenZFS Integration
+## Current FreeBSD releases and support
 
-FreeBSD provides first-class support for OpenZFS, one of the most advanced filesystems available today.
+FreeBSD maintains two major branches at a time. As of December 2026, the supported releases are:
 
-OpenZFS offers features such as:
+| Release | Released | Expected end of life |
+|---|---|---|
+| FreeBSD 15.2 (production) | 15 December 2026 | 30 September 2027 |
+| FreeBSD 15.1 | 16 June 2026 | 31 March 2027 |
+| FreeBSD 14.5 | 8 September 2026 | 30 June 2027 |
+| FreeBSD 14.4 | 10 March 2026 | 31 December 2026 |
 
-* Data integrity verification
-* Snapshots and clones
-* Compression
-* Replication
-* Storage pooling
-* Efficient management of large storage systems
+The FreeBSD Security Officer supports each point release until three months after the next point release on the same branch. From FreeBSD 15 onward, each stable branch is supported for four years from its .0 release: the 15.x branch is expected to reach end of life on 31 December 2029, and the 14.x branch on 30 November 2028. These are the earliest end-of-life dates, and the project may extend them.
 
-Because of these capabilities, FreeBSD is frequently used for storage servers, backup systems, and network-attached storage deployments.
+New installs should use FreeBSD 15.2. Our [FreeBSD 15.2 release coverage](/freebsd-15-2-released/) covers its post-quantum SSH host keys, OpenZFS 2.4.4 and new network drivers, along with the upgrade steps from 14.5 and 15.1.
 
-## Jails and System Isolation
+## Supported hardware and architectures
 
-FreeBSD introduced Jails long before modern container technologies became popular.
+FreeBSD sorts architectures into support tiers. For the 15.x branch:
 
-Jails allow administrators to run applications and services in isolated environments while sharing a single operating system kernel. This approach helps improve security, simplify service management, and reduce resource overhead compared to traditional virtual machines.
+- **Tier 1 (fully supported):** amd64 (64-bit x86) and aarch64 (64-bit ARM).
+- **Tier 2 (supported with fewer guarantees):** armv7, powerpc64, powerpc64le and riscv64.
+- **No longer supported:** 32-bit x86 (i386), armv6 and 32-bit PowerPC are not supported on 15.x. i386 remains a Tier 2 platform on the 14.x branch.
 
-Jails remain one of FreeBSD's defining technologies and continue to be widely used in production environments.
+Ready-made SD card images are available for single-board computers, including the Raspberry Pi 3 and 4, PINE64, ROCK64 and RockPro64. The FreeBSD/arm SD card images ship with default passwords for the `root` and `freebsd` users, so change both on first boot.
 
-## Software Availability
+## Key technologies in the base system
 
-FreeBSD provides two primary methods for installing software:
+### OpenZFS and boot environments
 
-* Binary packages using the `pkg` package manager.
-* Building applications from source using the Ports Collection.
+FreeBSD includes OpenZFS in the base system, and the installer can put the root file system on ZFS. That gives you checksummed data, snapshots, compression, send/receive replication and pooled storage from the first boot, which is why FreeBSD is common on file servers, backup targets and NAS appliances.
 
-The software repositories include thousands of applications covering desktop computing, development, multimedia, networking, databases, and server workloads.
+On a ZFS root, `bectl` manages **boot environments**: bootable snapshots of the system. Create one before an upgrade, and if the upgrade goes wrong, boot back into the old one. Since FreeBSD 15.2, the boot loader can also list and switch boot environments from its own prompt.
 
-This flexibility allows users to choose between convenience and customization depending on their requirements.
+### Jails
 
-## Common Use Cases
+Jails have been part of FreeBSD since the 4.x series, long before Linux containers became mainstream. A jail is an isolated environment with its own file system, users, processes and network addresses, running on the host's kernel. Jails are a lightweight way to separate services on one machine, and FreeBSD 15.0 added *service jails*, which confine a single system service with minimal setup.
 
-FreeBSD is suitable for a wide range of workloads and deployment scenarios.
+### bhyve virtualization
 
-Common use cases include:
+bhyve, FreeBSD's BSD-licensed hypervisor, has been in the base system since FreeBSD 10.0. It runs FreeBSD, OpenBSD, many Linux distributions and Microsoft Windows as guests. On x86 it needs a CPU with Intel EPT or AMD RVI/NPT, and it also runs on 64-bit ARM.
 
-* Web hosting
-* Database servers
-* File and storage servers
-* Virtual private servers
-* Firewalls and routers
-* Cloud infrastructure
-* Development environments
-* Desktop workstations
+### Firewalls and networking
 
-Its combination of performance, reliability, and advanced storage features makes it particularly attractive for server-oriented deployments.
+The base system includes three firewalls, **PF**, **IPFW** and **IPFILTER**, along with the ALTQ and dummynet traffic shapers. That choice, together with FreeBSD's networking stack and broad network card support, makes it a common base for routers and firewall appliances.
 
-## FreeBSD and Linux
+### Linux binary compatibility
 
-Although FreeBSD and Linux share many similarities and support much of the same open-source software ecosystem, they are separate operating systems with different development models and licensing approaches.
+The optional Linux compatibility layer, called the **Linuxulator**, runs many unmodified Linux binaries. Statically linked programs work once the `linux` kernel module is loaded. Dynamically linked programs also need a Linux userland under `/compat/linux`. FreeBSD 15.2 added an `ntsync` driver compatible with the Linux interface used by Wine and Proton.
 
-FreeBSD develops its operating system as a complete integrated platform, while Linux distributions typically combine the Linux kernel with software from numerous upstream projects.
+## Installing software: pkg, ports and pkgbase
 
-Many users appreciate FreeBSD for its consistency, documentation, and integrated design philosophy.
+FreeBSD offers more than 37,000 ported libraries and applications, installed in one of two ways:
 
-## Community and Development
+- **Binary packages** with `pkg`, for example `pkg install nginx`. This is the fastest route and the right default for most users.
+- **The Ports Collection**, which builds software from source and lets you change compile-time options, for example to enable or disable optional features.
 
-FreeBSD is developed by a global community of contributors and supported by organizations that help fund development, infrastructure, security work, and documentation.
+The base system itself can also be managed with packages, an approach called **pkgbase**. Most 15.x installation media still install the traditional distribution sets, upgraded with `freebsd-update`, but with FreeBSD 15.2 the project recommends the packaged base system for new installs. On an existing system, `pkg which /usr/bin/uname` tells you which method it uses.
 
-The project publishes regular releases that deliver hardware support improvements, performance enhancements, security updates, and new features while maintaining compatibility with existing systems whenever possible.
+## How to install FreeBSD
 
-Comprehensive documentation, active community forums, mailing lists, and technical handbooks have helped make FreeBSD accessible to both newcomers and experienced administrators.
+FreeBSD offers several kinds of installation media on its [download page](https://www.freebsd.org/where/):
 
-## Final Thoughts
+- **DVD ISO (`dvd1`) and full memstick image** for offline installs. The DVD image also includes a set of popular binary packages, such as a window manager and some applications.
+- **`disc1` ISO**, a smaller offline installer without the extra packages.
+- **`bootonly` ISO and `mini-memstick` image**, which download the system during install and need a network connection.
+- **Virtual machine images** for amd64, aarch64 and riscv64, including minimal `BASIC-CI` images that support cloud-init style setup.
+- **Cloud images** published directly by cloud providers, including Amazon EC2 and Google Compute Engine.
 
-FreeBSD remains one of the most respected Unix-like operating systems available today. Its combination of OpenZFS, Jails, strong networking capabilities, and a well-integrated operating system design has made it a trusted platform for servers, storage systems, networking equipment, and desktop computing alike.
+The text-based installer, `bsdinstall`, handles keyboard layout, disk partitioning (UFS or ZFS), optional components such as source code and debug symbols, network setup, users and services. It does not set up a graphical desktop.
 
-For users seeking a stable, secure, and highly maintainable operating system, FreeBSD continues to be an excellent choice.
+## FreeBSD on the desktop
+
+FreeBSD can run a full desktop, but you build it yourself after installation: install Xorg or a Wayland compositor and a desktop environment from packages, then configure the graphics driver. [KDE Plasma](/desktop/plasma), [GNOME](/desktop/gnome) and [Xfce](/desktop/xfce) are all available, along with lightweight window managers.
+
+Laptop support is improving. FreeBSD 15.1 rebased the Intel `iwlwifi` Wi-Fi driver and other LinuxKPI-based wireless drivers on Linux 7.0, and 15.2 can save and restore backlight brightness across reboots. Even so, check your Wi-Fi card and GPU against the release's hardware notes before installing on a laptop.
+
+If you want a FreeBSD desktop without the manual setup, look at a FreeBSD-based project instead:
+
+- [GhostBSD](/distribution/ghostbsd): a desktop system that follows FreeBSD closely and installs a preconfigured desktop out of the box.
+- [NomadBSD](/distribution/nomad): a live system designed to run from a USB drive.
+- [MidnightBSD](/distribution/midnightbsd): a desktop-focused fork with its own `mport` package system.
+
+Two more projects are historically tied to FreeBSD. [DragonFly BSD](/distribution/dragonfly) forked from FreeBSD 4.x in 2003 and is now developed independently. [TrueOS](/distribution/trueos), formerly PC-BSD, has been discontinued.
+
+## Who should use FreeBSD
+
+FreeBSD is a strong fit if you:
+
+- run **storage servers or NAS systems** and want OpenZFS integrated into the base system;
+- run **network appliances**, such as firewalls, routers or load balancers, and want PF or IPFW with a stable base;
+- want to **host many services on one machine**, isolating each in a jail;
+- ship a **commercial product** built on an operating system, where the BSD license matters;
+- prefer a **documented, integrated system** with clearly separated upgrades for the OS and applications.
+
+It is a weaker fit if you need a specific piece of proprietary Linux-only software, recent NVIDIA or Wi-Fi hardware that FreeBSD does not yet support, or a desktop that works out of the box. In those cases a Linux distribution or GhostBSD is usually the easier choice.
+
+## Development and governance
+
+FreeBSD is developed by a community of committers with commit access to the source tree. Committers elect the **Core Team**, which leads the project, every two years. Security advisories and errata are handled by the FreeBSD Security Officer team, and release engineering by a dedicated team.
+
+The **FreeBSD Foundation**, a US 501(c)(3) non-profit organization, supports the project by funding development, infrastructure, security work and advocacy. Documentation includes the [FreeBSD Handbook](https://docs.freebsd.org/en/books/handbook/), the manual pages and the FreeBSD Forums, and the [release notes](https://www.freebsd.org/releases/) for each version list hardware support and changes in detail.
