@@ -3,7 +3,7 @@
 # rel_me: true marks the profile link with rel="me" (Mastodon profile verification).
 - label: Mastodon
   icon: mastodon
-  url: https://floss.social/@opensourcefeed
+  url: https://mastodon.social/@opensourcefeed
   navbar: true
   rel_me: true
 - label: RSS feed
