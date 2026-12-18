@@ -204,6 +204,10 @@
       "w": 200,
       "h": 200
     },
+    "gooseberry.png": {
+      "w": 256,
+      "h": 256
+    },
     "haiku.svg": {
       "w": 605,
       "h": 179
@@ -757,6 +761,10 @@
     "gnoppix-preview.jpg": {
       "w": 1920,
       "h": 1080
+    },
+    "gooseberry.png": {
+      "w": 1280,
+      "h": 720
     },
     "haiku-deskbar.png": {
       "w": 1152,

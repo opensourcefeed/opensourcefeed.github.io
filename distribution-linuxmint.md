@@ -51,7 +51,7 @@ reviews:
   "Linux Mint 17.3 - May be the best distribution so far" : "https://open-source-feed.blogspot.com/2015/12/linux-mint-173-may-be-best-linux-distro.html"
 
 releases:
-  Linux Mint 27 Adrien BETA: /linux-mint-27-beta-release/
+  Linux Mint 27 Adrien: /linux-mint-27-release/
   LMDE 7 Gigi: /lmde7-gigi-debian-edition-release/
   Linux Mint 22.2 Zara: /linux-mint-22-2-zara-release/
   # TODO: add Linux Mint 22.3 Zena and 22.1 Xia here once those posts exist
