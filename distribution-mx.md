@@ -23,6 +23,7 @@ seo_title: MX Linux - Debian-Based Lightweight Linux Distribution
 description: "MX Linux is a Debian-based Linux distribution developed through a collaboration between the antiX and former MEPIS communities. It combines stability, efficiency, and user-friendly MX Tools for desktop users."
 
 releases:
+  MX 25.4 Infinity: /mx-linux-25-4-release/
   MX 25.2 Infinity: /mx-linux-25-2-release/
   MX 25 Infinity: /mx-linux-25-infinity-released/
   MX 23.2 Libretto: /mx-232-release/
