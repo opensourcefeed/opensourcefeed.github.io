@@ -26,7 +26,7 @@ If you are coming from 4.0, almost all of the system has changed. We covered the
 
 - **One ISO for mixed hardware.** The new core-3in1 image holds three systems: the full desktop, a minimal graphical system and a text console. The boot menu picks the largest one your RAM can hold.
 - **Newer kernel.** Linux 6.12.123 LTS replaces 6.12.120. It works better with Asus laptops and Realtek RTL8723BS Wi-Fi.
-- **Safer boot and network setup.** The Trame 1.4 settings tool can check and repair the EFI partition. It also shows Wi-Fi names with accents and non-Latin letters.
+- **Safer boot and network setup.** The Trame 1.4 settings tool can check and repair the EFI partition. Network names written in other alphabets, or with accented characters, now display correctly in its Wi-Fi list.
 - **Browser fix.** Toile 1.6, the light default browser, has a fix for its history.
 - **Text installer on all desktop ISOs.** You can install even if the graphical tool is not an option.
 - **More languages.** Two Simplified Chinese ISOs join the Korean one, all for 64-bit PCs. The core and firefox ISOs add Portuguese and Turkish locales, though the Cocon desktop itself still shows in English for Portuguese users.
@@ -40,8 +40,8 @@ If you are coming from 4.0, almost all of the system has changed. We covered the
 Check these limits first:
 
 - There is no OpenGL hardware acceleration, so it is a poor fit for 3D games.
-- Some big websites do not work in Toile yet. Pick the firefox ISO if you need them.
-- Do not upgrade the kernel in a live session. On an installed system, reboot right after a kernel upgrade.
+- Toile still fails on several large sites. If you depend on them, choose the firefox ISO.
+- Keep the kernel as it is while running live, since updating it there breaks drivers. After a kernel update on an installed system, restart straight away.
 
 ## Download SliTaz 5.1
 
