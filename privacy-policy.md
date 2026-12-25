@@ -30,7 +30,7 @@ These services may use cookies or similar technologies as part of their operatio
 
 ## Comments
 
-When you leave a comment on our Website, we use a third-party commenting service, EchoThread, to host and display comments. Any information you submit through this service, including your IP address, is subject to EchoThread's own privacy practices in addition to this Privacy Policy.
+Comments on our Website are provided by [giscus](https://giscus.app/), which stores them in GitHub Discussions. To comment, you sign in with a GitHub account and authorize giscus to post on your behalf. Your comments, reactions and GitHub username are public, both on our Website and in our GitHub repository. Loading the comment box connects your browser to giscus and GitHub, which may receive technical information such as your IP address. Information you submit is subject to the [giscus privacy policy](https://github.com/giscus/giscus/blob/main/PRIVACY-POLICY.md) and the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), in addition to this Privacy Policy.
 
 ## Security
 

@@ -599,7 +599,7 @@ Dates are sourced from official project histories and verified release records. 
 
 <hr/>
 
-{% include echothread.html %}
+{% include comments.html %}
 
 </div><!-- post -->
 </div><!-- col -->

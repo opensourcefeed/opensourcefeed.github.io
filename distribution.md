@@ -584,7 +584,7 @@ seo:
     <div class="distribution-comments">
         <h2>Propose a Distribution</h2>
         <p>If you are not able to see a distribution of your interest, comment below and we'll review and add it.</p>
-        {% include echothread.html %}
+        {% include comments.html %}
     </div>
 </div>
 

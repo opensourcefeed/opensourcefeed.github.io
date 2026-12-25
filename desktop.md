@@ -189,7 +189,7 @@ Browse detailed pages, screenshots, and technical information to choose the best
 If a desktop environment or window manager is missing, comment below and we'll review and add it.
 </p>
 
-{% include echothread.html %}
+{% include comments.html %}
 </div>
 
 </div>

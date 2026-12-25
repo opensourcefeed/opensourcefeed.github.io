@@ -202,10 +202,10 @@
             {% if page.last_modified_at %}
             <p class="last-updated">Last updated: {{ page.last_modified_at | date: "%B %d, %Y" }}</p>
             {% endif %}
-            <!--EchoThread comment box-->
+            <!-- giscus comment box -->
             <div class="comment-area">
                 <h2>What do you think about {{page.title}}?</h2>
-                {% include echothread.html %}
+                {% include comments.html %}
             </div>
             <!-- End of comment box -->
         </div>

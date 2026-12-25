@@ -1375,6 +1375,12 @@ main {
   }
 }
 
+// Reserve room for the lazily loaded giscus iframe to limit layout shift.
+.giscus {
+  margin-top: 1.5rem;
+  min-height: 382px;
+}
+
 .comment-area {
   margin-top: 1.5rem;
 
