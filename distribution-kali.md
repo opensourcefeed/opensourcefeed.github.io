@@ -13,11 +13,12 @@ blog: https://kali.org/blog/
 desktops: [xfce, gnome, plasma]   # TODO: add /desktop/xfce page if it does not exist yet
 base: [debian]
 tagline: Penetration testing and digital forensics distribution
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-25
 
 description: "Kali Linux is a Debian-based Linux distribution for penetration testing and digital forensics. Release news, new tools, and updates."
 
 releases:
+  Kali Linux 2026.4: /kali-linux-2026-4-release/
   Kali Linux 2026.3: /kali-linux-2026-3-release/
   Kali Linux 2026.2: /kali-linux-2026-2-released/
   Kali Linux 2026.1: /kali-linux-2026-1-release/
