@@ -51,7 +51,7 @@ The new tools are in the Kali repositories, ready to install with `apt`.
 For example:
 
 ```console
-$ sudo apt update && sudo apt -y install cryptolyzer koi
+$ sudo apt update && sudo apt -y install python3-cryptolyzer koi
 ```
 
 ### Kali NetHunter
