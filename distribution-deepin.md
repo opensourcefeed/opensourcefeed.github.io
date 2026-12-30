@@ -19,6 +19,7 @@ seo:
   type: OperatingSystem
 
 releases :
+  deepin 27.0.0: /deepin-27-0-0-release/
   deepin 25.3.0: /deepin-25-3-0-release/
   deepin 25.2.0: /deepin-25-2-0-release/
   deepin 25.1.0: /deepin-25-1-0-release/
