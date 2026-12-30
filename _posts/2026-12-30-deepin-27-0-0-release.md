@@ -5,6 +5,8 @@ categories: [deepin, linux, release]
 tags: [deepin, deepin-27, treeland, wayland, ai-assistant, linux-kernel, release]
 description: "deepin 27.0.0 brings back the Fashion Mode taskbar, makes the Treeland desktop official, adds offline voice input, and ships Linux 6.6 and 6.18 kernels."
 image: /assets/images/post-images/deepin/deepin-27-0-0-fashion-mode-release.webp
+video: "https://www.youtube.com/embed/e4gp9VS6qE0"
+videoTitle: "deepin 27.0.0 hands-on video tour"
 ---
 
 The deepin team released deepin 27.0.0 on December 30, 2026. The new major version brings back the floating Fashion Mode taskbar and declares Treeland, the project's Wayland compositor, officially available. The AI assistant can now plan and carry out tasks across the desktop.
