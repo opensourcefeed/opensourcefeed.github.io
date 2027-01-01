@@ -1,0 +1,1240 @@
+key: 2026-12
+kind: month
+label: December 2026
+compare_label: November 2026
+period:
+  start: '2026-12-01'
+  end: '2026-12-31'
+previous_period:
+  start: '2026-11-01'
+  end: '2026-11-30'
+generated: 2027-01-01 07:57
+distributions:
+- url: /distribution/boss
+  current:
+    rank: 1
+    count: 102
+    score: 100
+  previous: null
+  change: null
+- url: /distribution/cutefish
+  current:
+    rank: 2
+    count: 83
+    score: 81
+  previous:
+    rank: 18
+    count: 20
+  change: 16
+- url: /distribution/nixos
+  current:
+    rank: 3
+    count: 82
+    score: 80
+  previous:
+    rank: 42
+    count: 12
+  change: 39
+- url: /distribution/starbuntu
+  current:
+    rank: 4
+    count: 50
+    score: 49
+  previous:
+    rank: 1
+    count: 56
+  change: -3
+- url: /distribution/slitaz
+  current:
+    rank: 5
+    count: 46
+    score: 45
+  previous: null
+  change: null
+- url: /distribution/linuxmint
+  current:
+    rank: 6
+    count: 45
+    score: 44
+  previous:
+    rank: 10
+    count: 23
+  change: 4
+- url: /distribution/pop
+  current:
+    rank: 7
+    count: 38
+    score: 37
+  previous:
+    rank: 33
+    count: 15
+  change: 26
+- url: /distribution/bazzite
+  current:
+    rank: 8
+    count: 37
+    score: 36
+  previous:
+    rank: 22
+    count: 17
+  change: 14
+- url: /distribution/kite
+  current:
+    rank: 9
+    count: 36
+    score: 35
+  previous:
+    rank: 3
+    count: 33
+  change: -6
+- url: /distribution/haiku
+  current:
+    rank: 10
+    count: 33
+    score: 32
+  previous:
+    rank: 79
+    count: 7
+  change: 69
+- url: /distribution/mx
+  current:
+    rank: 11
+    count: 32
+    score: 31
+  previous:
+    rank: 62
+    count: 9
+  change: 51
+- url: /distribution/cachyos
+  current:
+    rank: 12
+    count: 30
+    score: 29
+  previous:
+    rank: 2
+    count: 36
+  change: -10
+- url: /distribution/zorin
+  current:
+    rank: 13
+    count: 30
+    score: 29
+  previous:
+    rank: 55
+    count: 10
+  change: 42
+- url: /distribution/kali
+  current:
+    rank: 14
+    count: 28
+    score: 27
+  previous:
+    rank: 12
+    count: 22
+  change: -2
+- url: /distribution/lubuntu
+  current:
+    rank: 15
+    count: 26
+    score: 25
+  previous:
+    rank: 47
+    count: 11
+  change: 32
+- url: /distribution/q4os
+  current:
+    rank: 16
+    count: 25
+    score: 25
+  previous:
+    rank: 14
+    count: 22
+  change: -2
+- url: /distribution/porteux
+  current:
+    rank: 17
+    count: 23
+    score: 23
+  previous:
+    rank: 16
+    count: 21
+  change: -1
+- url: /distribution/4mlinux
+  current:
+    rank: 18
+    count: 22
+    score: 22
+  previous:
+    rank: 27
+    count: 15
+  change: 9
+- url: /distribution/debian
+  current:
+    rank: 19
+    count: 22
+    score: 22
+  previous:
+    rank: 23
+    count: 17
+  change: 4
+- url: /distribution/parrot
+  current:
+    rank: 20
+    count: 22
+    score: 22
+  previous: null
+  change: null
+- url: /distribution/antergos-next
+  current:
+    rank: 21
+    count: 21
+    score: 21
+  previous:
+    rank: 4
+    count: 31
+  change: -17
+- url: /distribution/pardus
+  current:
+    rank: 22
+    count: 21
+    score: 21
+  previous:
+    rank: 109
+    count: 4
+  change: 87
+- url: /distribution/pentoo
+  current:
+    rank: 23
+    count: 21
+    score: 21
+  previous:
+    rank: 43
+    count: 12
+  change: 20
+- url: /distribution/fedora
+  current:
+    rank: 24
+    count: 19
+    score: 19
+  previous:
+    rank: 20
+    count: 18
+  change: -4
+- url: /distribution/openmandriva
+  current:
+    rank: 25
+    count: 19
+    score: 19
+  previous:
+    rank: 108
+    count: 4
+  change: 83
+- url: /distribution/steamos
+  current:
+    rank: 26
+    count: 19
+    score: 19
+  previous:
+    rank: 11
+    count: 23
+  change: -15
+- url: /distribution/trisquel
+  current:
+    rank: 27
+    count: 19
+    score: 19
+  previous:
+    rank: 19
+    count: 19
+  change: -8
+- url: /distribution/void
+  current:
+    rank: 28
+    count: 19
+    score: 19
+  previous:
+    rank: 96
+    count: 6
+  change: 68
+- url: /distribution/ubuntumate
+  current:
+    rank: 29
+    count: 18
+    score: 18
+  previous:
+    rank: 86
+    count: 7
+  change: 57
+- url: /distribution/devuan
+  current:
+    rank: 30
+    count: 17
+    score: 17
+  previous:
+    rank: 87
+    count: 6
+  change: 57
+- url: /distribution/peppermint
+  current:
+    rank: 31
+    count: 17
+    score: 17
+  previous:
+    rank: 32
+    count: 15
+  change: 1
+- url: /distribution/solus
+  current:
+    rank: 32
+    count: 17
+    score: 17
+  previous:
+    rank: 26
+    count: 16
+  change: -6
+- url: /distribution/sparky
+  current:
+    rank: 33
+    count: 17
+    score: 17
+  previous:
+    rank: 85
+    count: 7
+  change: 52
+- url: /distribution/spirallinux
+  current:
+    rank: 34
+    count: 17
+    score: 17
+  previous:
+    rank: 94
+    count: 6
+  change: 60
+- url: /distribution/arch
+  current:
+    rank: 35
+    count: 16
+    score: 16
+  previous:
+    rank: 41
+    count: 12
+  change: 6
+- url: /distribution/sabayon
+  current:
+    rank: 36
+    count: 16
+    score: 16
+  previous:
+    rank: 34
+    count: 15
+  change: -2
+- url: /distribution/ubuntu
+  current:
+    rank: 37
+    count: 16
+    score: 16
+  previous:
+    rank: 8
+    count: 25
+  change: -29
+- url: /distribution/ubuntubudgie
+  current:
+    rank: 38
+    count: 16
+    score: 16
+  previous:
+    rank: 102
+    count: 5
+  change: 64
+- url: /distribution/netrunner
+  current:
+    rank: 39
+    count: 15
+    score: 15
+  previous:
+    rank: 49
+    count: 11
+  change: 10
+- url: /distribution/slax
+  current:
+    rank: 40
+    count: 15
+    score: 15
+  previous:
+    rank: 38
+    count: 14
+  change: -2
+- url: /distribution/ubuntuunity
+  current:
+    rank: 41
+    count: 15
+    score: 15
+  previous:
+    rank: 65
+    count: 9
+  change: 24
+- url: /distribution/xubuntu
+  current:
+    rank: 42
+    count: 15
+    score: 15
+  previous:
+    rank: 113
+    count: 3
+  change: 71
+- url: /distribution/dsl
+  current:
+    rank: 43
+    count: 14
+    score: 14
+  previous:
+    rank: 59
+    count: 9
+  change: 16
+- url: /distribution/enso
+  current:
+    rank: 44
+    count: 14
+    score: 14
+  previous:
+    rank: 69
+    count: 8
+  change: 25
+- url: /distribution/lite
+  current:
+    rank: 45
+    count: 14
+    score: 14
+  previous:
+    rank: 61
+    count: 9
+  change: 16
+- url: /distribution/redhat
+  current:
+    rank: 46
+    count: 14
+    score: 14
+  previous:
+    rank: 92
+    count: 6
+  change: 46
+- url: /distribution/slackel
+  current:
+    rank: 47
+    count: 14
+    score: 14
+  previous:
+    rank: 83
+    count: 7
+  change: 36
+- url: /distribution/aerynos
+  current:
+    rank: 48
+    count: 13
+    score: 13
+  previous:
+    rank: 9
+    count: 23
+  change: -39
+- url: /distribution/antix
+  current:
+    rank: 49
+    count: 13
+    score: 13
+  previous:
+    rank: 6
+    count: 29
+  change: -43
+- url: /distribution/apricity
+  current:
+    rank: 50
+    count: 13
+    score: 13
+  previous:
+    rank: 17
+    count: 20
+  change: -33
+- url: /distribution/archlabs
+  current:
+    rank: 51
+    count: 13
+    score: 13
+  previous:
+    rank: 35
+    count: 14
+  change: -16
+- url: /distribution/kodachi
+  current:
+    rank: 52
+    count: 13
+    score: 13
+  previous:
+    rank: 71
+    count: 8
+  change: 19
+- url: /distribution/makulu
+  current:
+    rank: 53
+    count: 13
+    score: 13
+  previous:
+    rank: 24
+    count: 17
+  change: -29
+- url: /distribution/midnightbsd
+  current:
+    rank: 54
+    count: 13
+    score: 13
+  previous:
+    rank: 48
+    count: 11
+  change: -6
+- url: /distribution/opensuse
+  current:
+    rank: 55
+    count: 13
+    score: 13
+  previous:
+    rank: 21
+    count: 18
+  change: -34
+- url: /distribution/puppy
+  current:
+    rank: 56
+    count: 13
+    score: 13
+  previous:
+    rank: 90
+    count: 6
+  change: 34
+- url: /distribution/raspberry-pi-os
+  current:
+    rank: 57
+    count: 13
+    score: 13
+  previous:
+    rank: 25
+    count: 17
+  change: -32
+- url: /distribution/reactos
+  current:
+    rank: 58
+    count: 13
+    score: 13
+  previous:
+    rank: 91
+    count: 6
+  change: 33
+- url: /distribution/bodhi
+  current:
+    rank: 59
+    count: 12
+    score: 12
+  previous:
+    rank: 57
+    count: 9
+  change: -2
+- url: /distribution/crux
+  current:
+    rank: 60
+    count: 12
+    score: 12
+  previous:
+    rank: 52
+    count: 10
+  change: -8
+- url: /distribution/korora
+  current:
+    rank: 61
+    count: 12
+    score: 12
+  previous:
+    rank: 72
+    count: 8
+  change: 11
+- url: /distribution/kubuntu
+  current:
+    rank: 62
+    count: 12
+    score: 12
+  previous:
+    rank: 104
+    count: 4
+  change: 42
+- url: /distribution/mauna-linux
+  current:
+    rank: 63
+    count: 12
+    score: 12
+  previous:
+    rank: 13
+    count: 22
+  change: -50
+- url: /distribution/rosa
+  current:
+    rank: 64
+    count: 12
+    score: 12
+  previous:
+    rank: 63
+    count: 9
+  change: -1
+- url: /distribution/dragonfly
+  current:
+    rank: 65
+    count: 11
+    score: 11
+  previous:
+    rank: 58
+    count: 9
+  change: -7
+- url: /distribution/ghostbsd
+  current:
+    rank: 66
+    count: 11
+    score: 11
+  previous:
+    rank: 30
+    count: 15
+  change: -36
+- url: /distribution/redox
+  current:
+    rank: 67
+    count: 11
+    score: 11
+  previous:
+    rank: 53
+    count: 10
+  change: -14
+- url: /distribution/vanillaos
+  current:
+    rank: 68
+    count: 11
+    score: 11
+  previous:
+    rank: 76
+    count: 8
+  change: 8
+- url: /distribution/voyager
+  current:
+    rank: 69
+    count: 11
+    score: 11
+  previous:
+    rank: 54
+    count: 10
+  change: -15
+- url: /distribution/clover
+  current:
+    rank: 70
+    count: 10
+    score: 10
+  previous:
+    rank: 7
+    count: 28
+  change: -63
+- url: /distribution/deepin
+  current:
+    rank: 71
+    count: 10
+    score: 10
+  previous:
+    rank: 37
+    count: 14
+  change: -34
+- url: /distribution/gentoo
+  current:
+    rank: 72
+    count: 10
+    score: 10
+  previous:
+    rank: 97
+    count: 5
+  change: 25
+- url: /distribution/kaos
+  current:
+    rank: 73
+    count: 10
+    score: 10
+  previous:
+    rank: 46
+    count: 11
+  change: -27
+- url: /distribution/kdeneon
+  current:
+    rank: 74
+    count: 10
+    score: 10
+  previous:
+    rank: 110
+    count: 3
+  change: 36
+- url: /distribution/nitrux
+  current:
+    rank: 75
+    count: 10
+    score: 10
+  previous:
+    rank: 106
+    count: 4
+  change: 31
+- url: /distribution/nomad
+  current:
+    rank: 76
+    count: 10
+    score: 10
+  previous:
+    rank: 107
+    count: 4
+  change: 31
+- url: /distribution/pureos
+  current:
+    rank: 77
+    count: 10
+    score: 10
+  previous:
+    rank: 50
+    count: 11
+  change: -27
+- url: /distribution/tinycore
+  current:
+    rank: 78
+    count: 10
+    score: 10
+  previous:
+    rank: 39
+    count: 14
+  change: -39
+- url: /distribution/ubuntucinnamon
+  current:
+    rank: 79
+    count: 10
+    score: 10
+  previous:
+    rank: 114
+    count: 2
+  change: 35
+- url: /distribution/endless
+  current:
+    rank: 80
+    count: 9
+    score: 9
+  previous:
+    rank: 40
+    count: 13
+  change: -40
+- url: /distribution/mageia
+  current:
+    rank: 81
+    count: 9
+    score: 9
+  previous:
+    rank: 31
+    count: 15
+  change: -50
+- url: /distribution/trueos
+  current:
+    rank: 82
+    count: 9
+    score: 9
+  previous:
+    rank: 74
+    count: 8
+  change: -8
+- url: /distribution/antergos
+  current:
+    rank: 83
+    count: 8
+    score: 8
+  previous:
+    rank: 28
+    count: 15
+  change: -55
+- url: /distribution/endeavour
+  current:
+    rank: 84
+    count: 8
+    score: 8
+  previous:
+    rank: 15
+    count: 21
+  change: -69
+- url: /distribution/ferenos
+  current:
+    rank: 85
+    count: 8
+    score: 8
+  previous:
+    rank: 78
+    count: 7
+  change: -7
+- url: /distribution/lfs
+  current:
+    rank: 86
+    count: 8
+    score: 8
+  previous:
+    rank: 73
+    count: 8
+  change: -13
+- url: /distribution/manjaro
+  current:
+    rank: 87
+    count: 8
+    score: 8
+  previous:
+    rank: 5
+    count: 31
+  change: -82
+- url: /distribution/rhino-linux
+  current:
+    rank: 88
+    count: 8
+    score: 8
+  previous:
+    rank: 81
+    count: 7
+  change: -7
+- url: /distribution/tails
+  current:
+    rank: 89
+    count: 8
+    score: 8
+  previous:
+    rank: 95
+    count: 6
+  change: 6
+- url: /distribution/trident
+  current:
+    rank: 90
+    count: 8
+    score: 8
+  previous:
+    rank: 51
+    count: 11
+  change: -39
+- url: /distribution/archbang
+  current:
+    rank: 91
+    count: 7
+    score: 7
+  previous:
+    rank: 77
+    count: 7
+  change: -14
+- url: /distribution/arco
+  current:
+    rank: 92
+    count: 7
+    score: 7
+  previous:
+    rank: 29
+    count: 15
+  change: -63
+- url: /distribution/backbox
+  current:
+    rank: 93
+    count: 7
+    score: 7
+  previous:
+    rank: 56
+    count: 9
+  change: -37
+- url: /distribution/netbsd
+  current:
+    rank: 94
+    count: 7
+    score: 7
+  previous:
+    rank: 89
+    count: 6
+  change: -5
+- url: /distribution/redcore
+  current:
+    rank: 95
+    count: 7
+    score: 7
+  previous:
+    rank: 101
+    count: 5
+  change: 6
+- url: /distribution/salix
+  current:
+    rank: 96
+    count: 7
+    score: 7
+  previous:
+    rank: 64
+    count: 9
+  change: -32
+- url: /distribution/uruk
+  current:
+    rank: 97
+    count: 7
+    score: 7
+  previous:
+    rank: 115
+    count: 2
+  change: 18
+- url: /distribution/archman
+  current:
+    rank: 98
+    count: 6
+    score: 6
+  previous:
+    rank: 103
+    count: 4
+  change: 5
+- url: /distribution/chakra
+  current:
+    rank: 99
+    count: 6
+    score: 6
+  previous:
+    rank: 45
+    count: 11
+  change: -54
+- url: /distribution/elive
+  current:
+    rank: 100
+    count: 6
+    score: 6
+  previous:
+    rank: 68
+    count: 8
+  change: -32
+- url: /distribution/gnoppix
+  current:
+    rank: 101
+    count: 6
+    score: 6
+  previous:
+    rank: 88
+    count: 6
+  change: -13
+- url: /distribution/parsix
+  current:
+    rank: 102
+    count: 6
+    score: 6
+  previous:
+    rank: 111
+    count: 3
+  change: 9
+- url: /distribution/pclinuxos
+  current:
+    rank: 103
+    count: 6
+    score: 6
+  previous:
+    rank: 116
+    count: 1
+  change: 13
+- url: /distribution/shark
+  current:
+    rank: 104
+    count: 6
+    score: 6
+  previous:
+    rank: 82
+    count: 7
+  change: -22
+- url: /distribution/solydxk
+  current:
+    rank: 105
+    count: 6
+    score: 6
+  previous:
+    rank: 84
+    count: 7
+  change: -21
+- url: /distribution/ubuntugnome
+  current:
+    rank: 106
+    count: 6
+    score: 6
+  previous:
+    rank: 75
+    count: 8
+  change: -31
+- url: /distribution/ultimate
+  current:
+    rank: 107
+    count: 6
+    score: 6
+  previous:
+    rank: 66
+    count: 9
+  change: -41
+- url: /distribution/elementary
+  current:
+    rank: 108
+    count: 5
+    score: 5
+  previous:
+    rank: 60
+    count: 9
+  change: -48
+- url: /distribution/freebsd
+  current:
+    rank: 109
+    count: 5
+    score: 5
+  previous:
+    rank: 70
+    count: 8
+  change: -39
+- url: /distribution/porteus
+  current:
+    rank: 110
+    count: 5
+    score: 5
+  previous:
+    rank: 80
+    count: 7
+  change: -30
+- url: /distribution/refreshos
+  current:
+    rank: 111
+    count: 5
+    score: 5
+  previous:
+    rank: 93
+    count: 6
+  change: -18
+- url: /distribution/ubuntudeepin
+  current:
+    rank: 112
+    count: 5
+    score: 5
+  previous:
+    rank: 44
+    count: 12
+  change: -68
+- url: /distribution/arya
+  current:
+    rank: 113
+    count: 4
+    score: 4
+  previous:
+    rank: 36
+    count: 14
+  change: -77
+- url: /distribution/calculate
+  current:
+    rank: 114
+    count: 4
+    score: 4
+  previous:
+    rank: 67
+    count: 8
+  change: -47
+- url: /distribution/neptune
+  current:
+    rank: 115
+    count: 4
+    score: 4
+  previous:
+    rank: 98
+    count: 5
+  change: -17
+- url: /distribution/oracle
+  current:
+    rank: 116
+    count: 4
+    score: 4
+  previous:
+    rank: 99
+    count: 5
+  change: -17
+- url: /distribution/raspbian
+  current:
+    rank: 117
+    count: 4
+    score: 4
+  previous:
+    rank: 100
+    count: 5
+  change: -17
+- url: /distribution/siduction
+  current:
+    rank: 118
+    count: 3
+    score: 3
+  previous:
+    rank: 112
+    count: 3
+  change: -6
+- url: /distribution/maui
+  current:
+    rank: 119
+    count: 2
+    score: 2
+  previous:
+    rank: 105
+    count: 4
+  change: -14
+desktops:
+- url: /desktop/cutefish
+  current:
+    rank: 1
+    count: 55
+    score: 100
+  previous:
+    rank: 2
+    count: 29
+  change: 1
+- url: /desktop/gnome
+  current:
+    rank: 2
+    count: 37
+    score: 67
+  previous:
+    rank: 1
+    count: 37
+  change: -1
+- url: /desktop/budgie
+  current:
+    rank: 3
+    count: 28
+    score: 51
+  previous:
+    rank: 4
+    count: 23
+  change: 1
+- url: /desktop/lumina
+  current:
+    rank: 4
+    count: 27
+    score: 49
+  previous:
+    rank: 6
+    count: 21
+  change: 2
+- url: /desktop/cosmic
+  current:
+    rank: 5
+    count: 26
+    score: 47
+  previous:
+    rank: 10
+    count: 17
+  change: 5
+- url: /desktop/lxqt
+  current:
+    rank: 6
+    count: 24
+    score: 44
+  previous:
+    rank: 7
+    count: 20
+  change: 1
+- url: /desktop/plasma
+  current:
+    rank: 7
+    count: 22
+    score: 40
+  previous:
+    rank: 11
+    count: 15
+  change: 4
+- url: /desktop/xfce
+  current:
+    rank: 8
+    count: 22
+    score: 40
+  previous:
+    rank: 14
+    count: 14
+  change: 6
+- url: /desktop/cinnamon
+  current:
+    rank: 9
+    count: 21
+    score: 38
+  previous:
+    rank: 3
+    count: 27
+  change: -6
+- url: /desktop/deepin
+  current:
+    rank: 10
+    count: 19
+    score: 35
+  previous:
+    rank: 9
+    count: 18
+  change: -1
+- url: /desktop/enlightenment
+  current:
+    rank: 11
+    count: 17
+    score: 31
+  previous:
+    rank: 12
+    count: 14
+  change: 1
+- url: /desktop/lxde
+  current:
+    rank: 12
+    count: 17
+    score: 31
+  previous:
+    rank: 13
+    count: 14
+  change: 1
+- url: /desktop/hello
+  current:
+    rank: 13
+    count: 16
+    score: 29
+  previous:
+    rank: 5
+    count: 21
+  change: -8
+- url: /desktop/moksha
+  current:
+    rank: 14
+    count: 16
+    score: 29
+  previous:
+    rank: 17
+    count: 10
+  change: 3
+- url: /desktop/pantheon
+  current:
+    rank: 15
+    count: 16
+    score: 29
+  previous:
+    rank: 15
+    count: 11
+  change: 0
+- url: /desktop/mate
+  current:
+    rank: 16
+    count: 14
+    score: 25
+  previous:
+    rank: 8
+    count: 19
+  change: -8
+- url: /desktop/regolith
+  current:
+    rank: 17
+    count: 11
+    score: 20
+  previous:
+    rank: 18
+    count: 7
+  change: 1
+- url: /desktop/trinity
+  current:
+    rank: 18
+    count: 6
+    score: 11
+  previous:
+    rank: 16
+    count: 11
+  change: -2
