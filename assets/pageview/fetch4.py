@@ -1,4 +1,9 @@
-"""Build _data/rank.yaml from Google Analytics 4 page views.
+"""Build _data/rank.yaml from Google Analytics 4 data.
+
+Pages are ranked by engaged readers, not raw page views. Crawlers that open a
+page and leave at once are not engaged, and one person reloading a page (or
+coming back every day) counts once per country and traffic source. See
+``run_report``.
 
 For every period (last 30 days, last 3 months) two reports are fetched:
 the current window and the window immediately before it. The "previous"
@@ -15,13 +20,18 @@ FIRST_YEAR (``_data/rank_history/<key>.yaml``), plus an archive page stub for
 each one (``rank-archive/<key>.md``). Existing snapshots and stubs are never
 overwritten unless ``--rebuild-history`` is passed. Top entries in the live
 30-day ranking get a ``trend`` (monthly ranks, oldest first, then the
-current rank) used for sparklines.
+current rank) used for sparklines. Trend ranks are computed from Google
+Analytics on every run, because frozen snapshots without a ``metric`` key
+(made before 2027) are ranked by page views and are not comparable.
 
 Usage:  python3 fetch4.py [--rebuild-history]
 """
 
 from google.analytics.data_v1beta import BetaAnalyticsDataClient
-from google.analytics.data_v1beta.types import DateRange, Dimension, Metric, RunReportRequest
+from google.analytics.data_v1beta.types import (
+    DateRange, Dimension, Filter, FilterExpression, FilterExpressionList, Metric, RunReportRequest,
+)
+from concurrent.futures import ThreadPoolExecutor
 import argparse
 import datetime
 import glob
@@ -41,6 +51,9 @@ DATED_TITLE_PAGES = [
     os.path.join(SITE_ROOT, "page-hit-rank-desktops.md"),
 ]
 
+# Written to rank.yaml and new snapshots; the layouts pick the methodology text by it.
+METRIC = "readers"
+
 MONTHS_BACK = 12      # monthly snapshots kept up to date / used for trends
 FIRST_YEAR = 2023     # first year-in-review page (GA4 data starts mid-2022)
 
@@ -48,6 +61,9 @@ PERIODS = [
     {"key": "d30", "label": "Last 30 days", "days": 30, "legacy": True},
     {"key": "m3", "label": "Last 3 months", "days": 90, "legacy": False},
 ]
+
+REPORT_LIMIT = 100000  # rows per Google Analytics request (API maximum is 250000)
+PARALLEL_REPORTS = 4    # trend months fetched at once (API allows 10)
 
 CATEGORIES = {
     "distribution": "distributions",
@@ -149,25 +165,58 @@ def window_dates(days, offset_days=0, today=None):
     return start, end
 
 
+def ranked_pages_filter(aliases):
+    """Only fetch distribution/desktop pages and their aliases, not the whole site."""
+    begins_with = Filter.StringFilter.MatchType.BEGINS_WITH
+    filters = [
+        Filter(field_name="pagePath", string_filter=Filter.StringFilter(value=f"/{category}/", match_type=begins_with))
+        for category in CATEGORIES
+    ]
+    filters += [
+        Filter(field_name="pagePath", string_filter=Filter.StringFilter(value=alias, match_type=begins_with))
+        for alias in sorted(aliases)
+    ]
+    return FilterExpression(or_group=FilterExpressionList(
+        expressions=[FilterExpression(filter=item) for item in filters]))
+
+
 def run_report(client, property_id, start, end, canonical, aliases):
+    """Engaged readers per ranked page: {canonical_path: readers}.
+
+    Google Analytics reports one row per page, country and traffic source. An
+    engaged session lasts over 10 seconds, has two or more page views or has a
+    key event. Each row adds min(users, engaged sessions), so bounced bot
+    sessions add nothing and repeat visits by one user add 1.
+    """
     request = RunReportRequest(
         property=f"properties/{property_id}",
-        dimensions=[Dimension(name="pagePath")],
-        metrics=[Metric(name="screenPageViews")],
+        dimensions=[
+            Dimension(name="pagePath"),
+            Dimension(name="country"),
+            Dimension(name="sessionSourceMedium"),
+        ],
+        metrics=[Metric(name="totalUsers"), Metric(name="engagedSessions")],
         date_ranges=[DateRange(start_date=start.isoformat(), end_date=end.isoformat())],
-        limit=100000,
+        dimension_filter=ranked_pages_filter(aliases),
+        limit=REPORT_LIMIT,
     )
 
-    response = client.run_report(request)
-    print(f"{response.row_count} rows received for {start} .. {end}")
-
     counts = {}
-    for row in response.rows:
-        url = resolve_url(row.dimension_values[0].value, canonical, aliases)
-        if not url:
-            continue
-        counts[url] = counts.get(url, 0) + int(row.metric_values[0].value)
+    fetched = 0
+    while True:
+        request.offset = fetched
+        response = client.run_report(request)
+        for row in response.rows:
+            url = resolve_url(row.dimension_values[0].value, canonical, aliases)
+            if not url:
+                continue
+            users, engaged = (int(value.value) for value in row.metric_values)
+            counts[url] = counts.get(url, 0) + min(users, engaged)
+        fetched += len(response.rows)
+        if not response.rows or fetched >= response.row_count:
+            break
 
+    print(f"{fetched} rows received for {start} .. {end}")
     return counts
 
 
@@ -251,12 +300,12 @@ def write_archive_stub(snapshot, rebuild):
 
     if snapshot["kind"] == "year":
         title = f"Most Popular Linux Distros of {snapshot['label']}"
-        description = (f"The most-viewed Linux distributions, BSDs and desktop environments on "
+        description = (f"The most-read Linux distributions, BSDs and desktop environments on "
                        f"OpenSourceFeed in {snapshot['label']}, with rank changes from {snapshot['compare_label']}.")
         permalink = f"/page-hit-rank/{key}/"
     else:
         title = f"Most Popular Linux Distributions – {snapshot['label']}"
-        description = (f"Top Linux distributions, BSDs and desktop environments by OpenSourceFeed page views "
+        description = (f"Top Linux distributions, BSDs and desktop environments by OpenSourceFeed readers "
                        f"in {snapshot['label']}, with rank changes from {snapshot['compare_label']}.")
         permalink = "/page-hit-rank/" + key.replace("-", "/") + "/"
 
@@ -290,6 +339,7 @@ def make_snapshot(client, property_id, canonical, aliases, key, kind, label,
     snapshot = {
         "key": key,
         "kind": kind,
+        "metric": METRIC,
         "label": label,
         "compare_label": compare_label,
         "period": {"start": cur[0].isoformat(), "end": cur[1].isoformat()},
@@ -332,16 +382,18 @@ def ensure_history(client, property_id, canonical, aliases, today, rebuild=False
             write_archive_stub(snapshot, False)
 
 
-def attach_trends(data, today):
+def attach_trends(client, property_id, canonical, aliases, data, today):
     """Add monthly rank trends (last MONTHS_BACK months + current) to d30 entries."""
     months = complete_months(today, MONTHS_BACK)
-    snapshots = [load_snapshot(f"{y}-{m:02d}") or {} for y, m in months]
+    with ThreadPoolExecutor(max_workers=PARALLEL_REPORTS) as pool:
+        counts_by_month = list(pool.map(
+            lambda month: run_report(client, property_id, *month_bounds(*month), canonical, aliases), months))
     data["meta"]["trend_months"] = [datetime.date(y, m, 1).strftime("%b %Y") for y, m in months] + ["Now"]
 
-    for list_key in CATEGORIES.values():
+    for category, list_key in CATEGORIES.items():
         ranks_by_month = [
-            {e["url"]: e["current"]["rank"] for e in snap.get(list_key, [])}
-            for snap in snapshots
+            {e["url"]: e["current"]["rank"] for e in build_ranking(counts, {}, category, canonical)}
+            for counts in counts_by_month
         ]
         for entry in data["rankings"]["d30"][list_key]:
             entry["trend"] = [ranks.get(entry["url"]) for ranks in ranks_by_month] + [entry["current"]["rank"]]
@@ -377,6 +429,7 @@ def run_reports(property_id, rebuild_history=False):
     data = {
         "meta": {
             "current_date": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
+            "metric": METRIC,
             "periods": {},
         },
         "rankings": {},
@@ -405,7 +458,7 @@ def run_reports(property_id, rebuild_history=False):
                 data[key] = bucket[key]
 
     ensure_history(client, property_id, canonical, aliases, today, rebuild_history)
-    attach_trends(data, today)
+    attach_trends(client, property_id, canonical, aliases, data, today)
     update_dated_titles(today)
 
     save_rank_file(data)

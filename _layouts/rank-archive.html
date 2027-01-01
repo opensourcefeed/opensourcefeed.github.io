@@ -88,9 +88,9 @@ layout: default
       <h2 id="methodology">Methodology</h2>
       <dl>
         <dt>Data source</dt>
-        <dd>Page views of each distribution and desktop page on OpenSourceFeed during this {% if page.archive_kind == "year" %}calendar year{% else %}calendar month{% endif %}, from the Google Analytics Data API. Hits on old or alias URLs are merged into the main page.</dd>
+        <dd>{% if snap.metric == "readers" %}Engaged readers (people who stayed for more than 10 seconds or opened at least two pages, with repeat visits counted once){% else %}Page views{% endif %} of each distribution and desktop page on OpenSourceFeed during this {% if page.archive_kind == "year" %}calendar year{% else %}calendar month{% endif %}, from the Google Analytics Data API. Hits on old or alias URLs are merged into the main page.</dd>
         <dt>Popularity score</dt>
-        <dd>Each entry's page views divided by those of the #1 entry in the same list, scaled to 100.</dd>
+        <dd>Each entry's {% if snap.metric == "readers" %}engaged readers{% else %}page views{% endif %} divided by those of the #1 entry in the same list, scaled to 100.</dd>
         <dt>Rank change</dt>
         <dd>Compared with the rank in {{ snap.compare_label | default: "the previous period" }}. &ldquo;NEW&rdquo; means the entry was not ranked then.</dd>
         <dt>Frozen data</dt>
