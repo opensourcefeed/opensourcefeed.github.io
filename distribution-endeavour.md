@@ -9,13 +9,14 @@ logo: endeavouros-logo.png
 preview: endeavouros-preview.jpg
 image: /assets/images/preview/endeavouros-preview.jpg
 home_page: "https://endeavouros.com"
-desktops: [xfce,mate,cinnamon,gnome,budgie,plasma,lxqt,lxde,i3,bspwm,sway,openbox]
+desktops: [plasma,gnome,xfce,cinnamon,cosmic,lxqt,sway]
 base : [arch]
 tagline: A Simple Way to Use Arch Linux
 
 description : "EndeavourOS is an Arch-based Linux distribution by former Antergos community members. It offers a simple installer, multiple desktop environments, and the flexibility of Arch Linux for both new and experienced users."
 
 releases:
+  EndeavourOS Triton: /endeavouros-triton-release/
   EndeavourOS Titan Nova: /endeavouros-titan-nova-release/
   EndeavourOS Titan: /endeavouros-titan-release/
   EndeavourOS Ganymede Neo: /endeavouros-ganymede-neo-released/
@@ -48,31 +49,24 @@ Unlike Antergos, EndeavourOS avoids replacing Arch core packages with custom ver
 
 EndeavourOS uses the **Calamares installer**. It supports both offline and online installation modes.
 
-* **Offline installation** installs the Xfce desktop with a stable base system.
+* **Offline installation** installs the KDE Plasma desktop from the ISO.
 * **Online installation** allows users to select other desktop environments or window managers.
 
 The installer handles disk partitioning, user creation, locale setup, and bootloader configuration. After installation, users update the system using standard Arch tools.
 
 ## Desktop Environments and Window Managers
 
-EndeavourOS supports a wide range of desktop environments and window managers.
+As of the [Triton release](/endeavouros-triton-release/), EndeavourOS offers six desktop environments and one window manager:
 
-Available desktop environments include:
+* [KDE Plasma](/desktop/plasma) (Wayland only)
+* [GNOME](/desktop/gnome)
+* [Xfce](/desktop/xfce)
+* [Cinnamon](/desktop/cinnamon)
+* [COSMIC](/desktop/cosmic)
+* [LXQt](/desktop/lxqt)
+* Sway, a tiling window manager for Wayland
 
-* Xfce
-* GNOME
-* KDE Plasma
-* Cinnamon
-* MATE
-* Budgie
-* LXQt
-
-It also supports window managers such as:
-
-* i3
-* bspwm
-* sway
-* Openbox
+Triton removed MATE, LXDE and i3 from the installer. Budgie is also missing for now, until its Wayland session matures. You can still install other desktops from the Arch repositories after setup.
 
 This flexibility makes EndeavourOS suitable for both traditional desktop use and minimal keyboard-driven workflows.
 
