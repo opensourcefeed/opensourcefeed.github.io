@@ -20,7 +20,7 @@
         {% if include.kind == "distribution" %}
         <div class="glance-fact">
             <dt>Status</dt>
-            <dd>{% if page.status == "Discontinued" %}<span class="status-badge status-discontinued">Discontinued</span>{% else %}<span class="status-badge status-active">Active</span>{% endif %}</dd>
+            <dd>{% if page.status == "Discontinued" %}<span class="status-badge status-discontinued">Discontinued</span>{% elsif page.status == "Inactive" %}<span class="status-badge status-discontinued">Inactive</span>{% else %}<span class="status-badge status-active">Active</span>{% endif %}</dd>
         </div>
         {% if page.type %}
         <div class="glance-fact">
