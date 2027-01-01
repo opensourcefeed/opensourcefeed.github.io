@@ -5,6 +5,8 @@ categories: [endeavour, arch, release]
 tags: [endeavouros, arch-linux, triton, cosmic, sway, wayland, rolling-release, release]
 description: "EndeavourOS Triton adds COSMIC and Sway, drops MATE, LXDE and i3, moves the live ISO to Plasma on Wayland, and ships Linux 7.3.11 and Mesa 26.3.3."
 image: /assets/images/post-images/endeavouros/endeavouros-triton-release.webp
+video: "https://www.youtube.com/embed/2x26DFJIm5w"
+videoTitle: "EndeavourOS Triton hands-on video tour"
 ---
 
 The EndeavourOS team released EndeavourOS Triton on December 30, 2026. The new ISO adds COSMIC and Sway as install options and removes MATE, LXDE and i3. The live session now runs KDE Plasma on Wayland.
